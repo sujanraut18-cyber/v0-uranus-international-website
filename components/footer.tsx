@@ -38,7 +38,7 @@ export default function Footer() {
               <div className="relative h-20 w-20 bg-white rounded-full p-1">
                 <Image
                   src="/images/logo.png"
-                  alt="Uranus International Education Logo"
+                  alt="Uranus Logo"
                   fill
                   className="object-contain"
                 />

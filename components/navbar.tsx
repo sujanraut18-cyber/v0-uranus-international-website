@@ -87,13 +87,13 @@ export default function Navbar() {
   }
 
   return (
-    <nav className="bg-white shadow-md sticky top-0 z-40">
+    <nav className="bg-white/95 backdrop-blur border-b border-gold-200/60 sticky top-0 z-40">
       <div className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image src="/images/logo.png" alt="Uranus International" width={50} height={50} />
-            <span className="ml-2 text-xl font-bold text-gray-800">Uranus International</span>
+            <span className="ml-3 leading-tight"><span className="block font-display text-2xl font-semibold text-navy-900">Uranus</span><span className="block text-[10px] tracking-[0.25em] uppercase text-gold-600 font-semibold">International Education</span></span>
           </Link>
 
           {/* Mobile menu button */}

@@ -12,7 +12,7 @@ export default function CanadaFeature() {
     <section id="canada" className="py-24 bg-white overflow-hidden">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center mb-16 fade-in-up">
-          <div className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold border-navy-200 text-navy-800 mb-4">
+          <div className="flex w-fit mx-auto items-center eyebrow mb-4">
             Featured Destination
           </div>
 

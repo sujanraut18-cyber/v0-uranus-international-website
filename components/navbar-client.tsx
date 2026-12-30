@@ -45,7 +45,7 @@ export function NavbarClient({
             {item.href ? (
               <Link
                 href={item.href}
-                className="text-gray-700 hover:text-blue-600 font-medium"
+                className="text-navy-800 hover:text-gold-600 text-sm font-semibold tracking-wide"
                 onClick={(e) => handleNavigation(item.href, e)}
               >
                 {item.label}
@@ -80,7 +80,7 @@ export function NavbarClient({
               {item.href ? (
                 <Link
                   href={item.href}
-                  className="text-gray-700 hover:text-blue-600 font-medium text-lg"
+                  className="text-navy-900 hover:text-gold-600 font-display text-3xl"
                   onClick={(e) => handleNavigation(item.href, e)}
                 >
                   {item.label}

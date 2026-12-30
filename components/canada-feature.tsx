@@ -233,7 +233,7 @@ export default function CanadaFeature() {
             </Tabs>
 
             <div className="mt-8">
-              <Link href="/destinations#canada">
+              <Link href="/destinations/canada">
                 <Button className="bg-red-600 hover:bg-red-700 text-white">Explore Study Options in Canada</Button>
               </Link>
             </div>

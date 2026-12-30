@@ -238,7 +238,7 @@ export default function AustraliaFeature() {
             </Tabs>
 
             <div className="mt-8">
-              <Link href="/destinations#australia">
+              <Link href="/destinations/australia">
                 <Button className="bg-blue-600 hover:bg-blue-700 text-white">Explore Study Options in Australia</Button>
               </Link>
             </div>

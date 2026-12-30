@@ -249,7 +249,7 @@ export default function Home() {
                     </li>
                   </ul>
                 </div>
-                <Link href="/destinations#uk">
+                <Link href="/destinations/uk">
                   <Button className="w-full bg-red-600 hover:bg-red-700 text-white">Explore UK Study Options</Button>
                 </Link>
               </div>
@@ -289,7 +289,7 @@ export default function Home() {
                     </li>
                   </ul>
                 </div>
-                <Link href="/destinations#usa">
+                <Link href="/destinations/usa">
                   <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">Explore USA Study Options</Button>
                 </Link>
               </div>
@@ -329,7 +329,7 @@ export default function Home() {
                     </li>
                   </ul>
                 </div>
-                <Link href="/destinations#canada">
+                <Link href="/destinations/canada">
                   <Button className="w-full bg-red-600 hover:bg-red-700 text-white">
                     Explore Canada Study Options
                   </Button>
@@ -371,7 +371,7 @@ export default function Home() {
                     </li>
                   </ul>
                 </div>
-                <Link href="/destinations#germany">
+                <Link href="/destinations/germany">
                   <Button className="w-full bg-yellow-600 hover:bg-yellow-700 text-white">
                     Explore Germany Study Options
                   </Button>

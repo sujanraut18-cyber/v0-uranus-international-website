@@ -236,7 +236,7 @@ export default function UKFeature() {
             </Tabs>
 
             <div className="mt-8">
-              <Link href="/destinations#uk">
+              <Link href="/destinations/uk">
                 <Button className="bg-red-600 hover:bg-red-700 text-white">Explore Study Options in the UK</Button>
               </Link>
             </div>

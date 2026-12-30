@@ -181,7 +181,7 @@ export default function GermanyFeature() {
             </Tabs>
 
             <div className="mt-8">
-              <Link href="/destinations#germany">
+              <Link href="/destinations/germany">
                 <Button className="bg-red-600 hover:bg-red-700 text-white">Explore Study Options in Germany</Button>
               </Link>
             </div>

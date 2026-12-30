@@ -58,7 +58,6 @@ export default function DestinationCardModern({
 
       window.scrollTo({
         top: offsetPosition,
-        behavior: "smooth",
       })
     }
   }

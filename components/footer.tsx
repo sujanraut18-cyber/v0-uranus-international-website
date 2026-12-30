@@ -1,8 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Facebook, Instagram, Twitter, Linkedin, Mail, Phone, MapPin, ArrowRight } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -15,17 +13,16 @@ export default function Footer() {
           <div className="max-w-4xl mx-auto text-center">
             <h3 className="text-2xl md:text-3xl font-bold mb-4 text-white">Stay Updated with Latest Opportunities</h3>
             <p className="text-gray-200 mb-8 max-w-2xl mx-auto">
-              Subscribe to our newsletter to receive updates on scholarships, university application deadlines, and
-              study abroad tips.
+              Message us on WhatsApp to get updates on scholarships, university application deadlines and study abroad tips.
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-              <Input
-                type="email"
-                placeholder="Your email address"
-                className="bg-navy-700 border-navy-600 text-white placeholder:text-gray-300 focus:border-gold-500"
-              />
-              <Button className="bg-gold-500 hover:bg-gold-600 text-navy-900 font-medium">Subscribe</Button>
-            </div>
+            <a
+              href="https://wa.me/9779714040196?text=Hello%2C%20please%20send%20me%20updates%20on%20scholarships%20and%20intakes."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center h-12 px-8 rounded-sm bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold tracking-wide"
+            >
+              Get updates on WhatsApp
+            </a>
           </div>
         </div>
       </div>
@@ -174,7 +171,7 @@ export default function Footer() {
             <Link href="/terms-of-service" className="hover:text-white">
               Terms of Service
             </Link>
-            <Link href="/sitemap" className="hover:text-white">
+            <Link href="/site-map" className="hover:text-white">
               Sitemap
             </Link>
           </div>

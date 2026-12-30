@@ -50,14 +50,22 @@ export default function ContactPage() {
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true)
-
-    // Simulate form submission
-    setTimeout(() => {
-      console.log(values)
-      setIsSubmitting(false)
-      setIsSuccess(true)
-      form.reset()
-    }, 1500)
+    // Send the enquiry straight to our WhatsApp so no message is ever lost
+    const text = [
+      "New enquiry from uranusnepal.asia",
+      `Name: ${values.name}`,
+      `Email: ${values.email}`,
+      `Phone: ${values.phone}`,
+      `Destination: ${values.destination}`,
+      values.courseInterest ? `Course: ${values.courseInterest}` : "",
+      `Message: ${values.message}`,
+    ]
+      .filter(Boolean)
+      .join("\n")
+    window.open(`https://wa.me/9779714040196?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer")
+    setIsSubmitting(false)
+    setIsSuccess(true)
+    form.reset()
   }
 
   return (
@@ -237,10 +245,9 @@ export default function ContactPage() {
                       <polyline points="20 6 9 17 4 12"></polyline>
                     </svg>
                   </div>
-                  <h3 className="text-lg font-semibold text-green-800 mb-2">Message Sent Successfully!</h3>
+                  <h3 className="text-lg font-semibold text-green-800 mb-2">Almost done: press Send in WhatsApp</h3>
                   <p className="text-green-700 mb-4">
-                    Thank you for contacting Uranus International Education. One of our counselors will get back to you
-                    shortly.
+                    WhatsApp has opened with your details filled in. Press Send there and a counsellor will reply shortly. If it did not open, message us on +977 971-4040196.
                   </p>
                   <Button onClick={() => setIsSuccess(false)} className="bg-navy-600 hover:bg-navy-700">
                     Send Another Message

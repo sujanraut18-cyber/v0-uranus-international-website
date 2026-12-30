@@ -87,18 +87,19 @@ export default function Navbar() {
   }
 
   return (
-    <nav className="bg-white/95 backdrop-blur border-b border-gold-200/60 sticky top-0 z-40">
+    <nav className="bg-white border-b border-gold-200/60 sticky top-0 z-40">
       <div className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <Image src="/images/logo-wordmark.png" alt="Uranus International Education – Achieve Beyond" width={1204} height={324} priority className="h-11 md:h-12 w-auto" />
+            <span className="flex h-12 w-12 items-center justify-center rounded-full ring-1 ring-gold-400 bg-white"><Image src="/images/logo-mark.png" alt="" width={319} height={319} priority className="h-9 w-9" /></span>
+            <span className="ml-3 leading-tight"><span className="block font-display text-2xl font-semibold text-navy-900">Uranus</span><span className="block text-[10px] tracking-[0.25em] uppercase text-gold-600 font-semibold">International Education</span></span>
           </Link>
 
           {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(true)}
-            className="md:hidden text-gray-500 hover:text-gray-700 focus:outline-none"
+            className="md:hidden text-gray-500 hover:text-navy-900 focus:outline-none"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"

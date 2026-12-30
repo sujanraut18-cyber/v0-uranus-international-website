@@ -59,7 +59,7 @@ export function NavbarClient({
 
       {/* Mobile menu */}
       <div
-        className={`md:hidden fixed inset-0 bg-white z-50 ${isOpen ? "block" : "hidden"}`}
+        className={`md:hidden fixed inset-0 h-[100dvh] overflow-y-auto bg-white z-50 ${isOpen ? "block" : "hidden"}`}
       >
         <div className="flex justify-end p-4">
           <button onClick={() => setIsOpen(false)} className="text-gray-500 hover:text-gray-700">

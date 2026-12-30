@@ -252,56 +252,6 @@ export default function AppliedCoursesPage() {
         </div>
       </section>
 
-      {/* Industry Partnerships Section */}
-      <section id="industry-partnerships" className="py-16 bg-gray-50">
-        <div className="container">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="order-2 md:order-1 space-y-6">
-              <div className="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-navy-600 text-white hover:bg-navy-700">
-                Industry Connections
-              </div>
-              <h2 className="text-3xl font-bold tracking-tight">Our Industry Partnerships</h2>
-              <p className="text-gray-600">
-                We maintain strong relationships with universities that have excellent industry connections. These
-                partnerships ensure that our students have access to programs that include internships, industry
-                projects, and job placement assistance.
-              </p>
-
-              <div className="space-y-4">
-                <h3 className="text-xl font-semibold">Benefits of Our Industry Network:</h3>
-                <ul className="space-y-3">
-                  {[
-                    "Access to universities with strong industry advisory boards",
-                    "Programs featuring internships and work placements",
-                    "Opportunities for industry-sponsored projects",
-                    "Connections to alumni working in relevant industries",
-                    "Information about industry recruitment events",
-                    "Insights into industry trends and skill requirements",
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-start">
-                      <Check className="mr-2 h-5 w-5 text-green-500 shrink-0 mt-0.5" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <Link href="/contact">
-                <Button className="mt-4 bg-navy-600 hover:bg-navy-700">Learn More About Our Industry Network</Button>
-              </Link>
-            </div>
-            <div className="order-1 md:order-2">
-              <Image
-                src="/placeholder.svg?height=500&width=600"
-                alt="Industry Partnerships"
-                width={600}
-                height={500}
-                className="rounded-lg shadow-lg"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
 
 
       {/* CTA Section */}

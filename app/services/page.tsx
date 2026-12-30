@@ -371,15 +371,6 @@ export default function ServicesPage() {
                 Book a Free Consultation
               </Button>
             </Link>
-            <Link href="/testimonials">
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-white text-white hover:bg-white/20 w-full sm:w-auto"
-              >
-                Read Success Stories
-              </Button>
-            </Link>
           </div>
         </div>
       </section>

@@ -34,6 +34,13 @@ export default function Navbar() {
 
     handleScroll()
     window.addEventListener("scroll", handleScroll, { passive: true })
+
+    // Load every menu page in the background so clicks open instantly
+    ;["/", "/destinations", "/applied-courses", "/testimonials", "/contact", "/services", "/about"].forEach((route) => {
+      try {
+        router.prefetch(route)
+      } catch {}
+    })
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 

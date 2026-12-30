@@ -2,7 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Button } from "@/components/ui/button"
-import { CheckCircle2, GraduationCap, CalendarDays, FileText, ClipboardList, MessageCircle } from "lucide-react"
+import { CheckCircle2, GraduationCap, CalendarDays, FileText, ClipboardList, MessageCircle, Wallet } from "lucide-react"
 
 type Country = {
   name: string
@@ -15,6 +15,7 @@ type Country = {
   intakes: string[]
   requirements: string[]
   documents: string[]
+  funds: string[]
 }
 
 const COMMON_DOCS = [
@@ -47,6 +48,7 @@ const countries: Record<string, Country> = {
       "English: IELTS / PTE / TOEFL or university's own test",
       "Pre-CAS / credibility interview with the university",
     ],
+    funds: ["£1,570 a month in London or £1,203 a month outside London, for up to 9 months (applications from 30 Nov 2026)", "Plus any first-year tuition fee not yet paid", "Money must be held for 28 days in a row"],
     documents: [...COMMON_DOCS, "CAS from the university and TB test certificate for the visa"],
   },
   usa: {
@@ -69,6 +71,7 @@ const countries: Record<string, Country> = {
       "English: IELTS / TOEFL / Duolingo",
       "F-1 visa interview at the US Embassy",
     ],
+    funds: ["No single national figure: each university sets the amount shown on your I-20", "Usually one year of tuition plus living costs", "Typical living costs: USD 18,000-25,000 a year, depending on the city"],
     documents: [...COMMON_DOCS, "I-20 from the university, SEVIS fee receipt and DS-160 form"],
   },
   canada: {
@@ -91,6 +94,7 @@ const countries: Record<string, Country> = {
       "English: IELTS / PTE / TOEFL / Duolingo",
       "Provincial Attestation Letter (PAL) where required",
     ],
+    funds: ["CAD 23,448 for one year of living costs (applications from 1 Sept 2026, outside Quebec)", "Plus first-year tuition and travel costs", "Officers now check where the money comes from in every application"],
     documents: [...COMMON_DOCS, "Letter of acceptance, PAL and GIC / proof of funds"],
   },
   australia: {
@@ -113,6 +117,7 @@ const countries: Record<string, Country> = {
       "English: IELTS / PTE / TOEFL",
       "Genuine Student (GS) requirement for the visa",
     ],
+    funds: ["AUD 29,710 for 12 months of living costs", "Plus first-year tuition and about AUD 2,000 for travel", "Student visa fee: AUD 2,500 (from 1 July 2026)"],
     documents: [...COMMON_DOCS, "CoE from the institution, OSHC health cover and GS statement"],
   },
   germany: {
@@ -135,6 +140,7 @@ const countries: Record<string, Country> = {
       "English (IELTS/TOEFL) or German (B1–C1) depending on the course",
       "APS certificate (where required) and blocked account",
     ],
+    funds: ["€11,904 in a blocked account, released at €992 a month", "Health insurance: roughly €120-140 a month", "Semester fee at public universities: usually €150-350"],
     documents: [...COMMON_DOCS, "APS certificate, blocked account confirmation and health insurance"],
   },
 }
@@ -200,10 +206,13 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           <Block icon={CalendarDays} title="Intakes" items={c.intakes} />
           <Block icon={FileText} title="Entry requirements" items={c.requirements} />
           <div className="md:col-span-2">
+            <Block icon={Wallet} title="Money you must show for the visa" items={c.funds} />
+          </div>
+          <div className="md:col-span-2">
             <Block icon={FileText} title="Documents you will need" items={c.documents} />
           </div>
           <p className="md:col-span-2 text-sm text-gray-500">
-            Visa and work rules change often. We check the latest rules for your profile in your free counselling session.
+            Figures checked December 2026. Visa and work rules change often. We check the latest rules for your profile in your free counselling session.
           </p>
         </div>
       </section>

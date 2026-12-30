@@ -119,7 +119,7 @@ export default function GermanyFeature() {
                       <div>
                         <h3 className="font-bold text-lg mb-1">Cost of Living</h3>
                         <p className="text-gray-600">
-                          Monthly expenses: €850-€1,000 (cities like Berlin, Munich may be higher)
+                          Monthly expenses: about €992-€1,200 (cities like Berlin, Munich may be higher)
                         </p>
                         <ul className="mt-2 space-y-1 text-sm text-gray-600">
                           <li>• Accommodation: €300-€600/month</li>
@@ -156,7 +156,7 @@ export default function GermanyFeature() {
                         <h3 className="font-bold text-lg mb-1">Visa Information</h3>
                         <p className="text-gray-600">
                           Student visa requirements include proof of university admission, health insurance, and
-                          financial resources (€10,332 per year in a blocked account). The visa process typically takes
+                          financial resources (€11,904 per year in a blocked account, released at €992 per month). The visa process typically takes
                           4-6 weeks.
                         </p>
                       </div>

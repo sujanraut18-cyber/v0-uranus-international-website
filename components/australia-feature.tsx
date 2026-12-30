@@ -121,7 +121,7 @@ export default function AustraliaFeature() {
                       <div>
                         <h3 className="font-bold text-lg mb-1">Cost of Living</h3>
                         <p className="text-gray-600">
-                          Monthly expenses: AUD 1,800-2,500 (varies by city and lifestyle)
+                          Monthly expenses: AUD 2,000-2,800 (varies by city and lifestyle)
                         </p>
                         <ul className="mt-2 space-y-1 text-sm text-gray-600">
                           <li>• Accommodation: AUD 600-1,200/month</li>
@@ -139,7 +139,7 @@ export default function AustraliaFeature() {
                         <h3 className="font-bold text-lg mb-1">Part-time Work Rules</h3>
                         <p className="text-gray-600">
                           International students can work up to 48 hours per fortnight during the semester and unlimited
-                          hours during scheduled breaks. The minimum wage is approximately AUD 21.38 per hour, one of
+                          hours during scheduled breaks. The minimum wage is AUD 26.44 per hour from 1 July 2026, one of
                           the highest in the world, making Australia an attractive destination for students who need to
                           support themselves.
                         </p>
@@ -160,7 +160,7 @@ export default function AustraliaFeature() {
                         <h3 className="font-bold text-lg mb-1">Visa Information</h3>
                         <p className="text-gray-600">
                           The Student Visa (Subclass 500) requires a Confirmation of Enrollment (CoE), proof of
-                          financial capacity (AUD 21,041 per year), health insurance (OSHC), and English proficiency.
+                          financial capacity (AUD 29,710 per year for living costs), health insurance (OSHC), and English proficiency.
                           Processing times range from 4-6 weeks, and the visa allows multiple entries to Australia for
                           the duration of your course.
                         </p>

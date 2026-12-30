@@ -122,10 +122,10 @@ export default function USAFeature() {
                       <div>
                         <h3 className="font-bold text-lg mb-1">Cost of Living</h3>
                         <p className="text-gray-600">
-                          Monthly expenses: $1,200-$2,000 (varies significantly by location)
+                          Monthly expenses: $1,500-$2,500 (varies significantly by location)
                         </p>
                         <ul className="mt-2 space-y-1 text-sm text-gray-600">
-                          <li>• Accommodation: $600-$1,200/month</li>
+                          <li>• Accommodation: $800-$1,600/month</li>
                           <li>• Food: $300-$500/month</li>
                           <li>• Transport: $50-$100/month</li>
                         </ul>

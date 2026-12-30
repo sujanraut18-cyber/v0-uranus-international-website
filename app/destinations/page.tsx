@@ -88,7 +88,7 @@ export default function DestinationsPage() {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-red-400">Living Costs</h4>
-                    <p className="text-gray-300">£1,000 - £1,500/month</p>
+                    <p className="text-gray-300">£1,203 - £1,570/month</p>
                   </div>
                 </div>
                 <Link href="/destinations/uk">
@@ -146,7 +146,7 @@ export default function DestinationsPage() {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-blue-400">Living Costs</h4>
-                    <p className="text-gray-300">$1,200 - $2,000/month</p>
+                    <p className="text-gray-300">$1,500 - $2,500/month</p>
                   </div>
                 </div>
                 <Link href="/destinations/usa">
@@ -200,11 +200,11 @@ export default function DestinationsPage() {
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-red-400">Tuition Fees</h4>
-                    <p className="text-gray-300">CAD 15,000 - 30,000/year</p>
+                    <p className="text-gray-300">CAD 20,000 - 40,000/year</p>
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-red-400">Living Costs</h4>
-                    <p className="text-gray-300">CAD 1,000 - 1,500/month</p>
+                    <p className="text-gray-300">CAD 23,448/year (visa proof)</p>
                   </div>
                 </div>
                 <Link href="/destinations/canada">
@@ -264,7 +264,7 @@ export default function DestinationsPage() {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-yellow-400">Living Costs</h4>
-                    <p className="text-gray-300">€850 - €1,000/month</p>
+                    <p className="text-gray-300">€992/month (€11,904 blocked)</p>
                   </div>
                 </div>
                 <Link href="/destinations/germany">
@@ -320,11 +320,11 @@ export default function DestinationsPage() {
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-blue-400">Tuition Fees</h4>
-                    <p className="text-gray-300">AUD 20,000 - 45,000/year</p>
+                    <p className="text-gray-300">AUD 25,000 - 50,000/year</p>
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-2 text-blue-400">Living Costs</h4>
-                    <p className="text-gray-300">AUD 1,800 - 2,500/month</p>
+                    <p className="text-gray-300">AUD 29,710/year (visa proof)</p>
                   </div>
                 </div>
                 <Link href="/destinations/australia">
@@ -402,25 +402,25 @@ export default function DestinationsPage() {
                   <td className="p-4 font-medium">Average Tuition (Annual)</td>
                   <td className="p-4 text-center">£15,000 - £25,000</td>
                   <td className="p-4 text-center">$20,000 - $50,000</td>
-                  <td className="p-4 text-center">CAD 15,000 - 30,000</td>
+                  <td className="p-4 text-center">CAD 20,000 - 40,000</td>
                   <td className="p-4 text-center">€0 - €3,000</td>
-                  <td className="p-4 text-center">AUD 20,000 - 45,000</td>
+                  <td className="p-4 text-center">AUD 25,000 - 50,000</td>
                 </tr>
                 <tr className="border-b border-gray-800 bg-gray-800">
                   <td className="p-4 font-medium">Work During Studies</td>
                   <td className="p-4 text-center">20 hrs/week</td>
                   <td className="p-4 text-center">20 hrs/week (on-campus)</td>
-                  <td className="p-4 text-center">20 hrs/week</td>
-                  <td className="p-4 text-center">120 full days/year</td>
+                  <td className="p-4 text-center">24 hrs/week</td>
+                  <td className="p-4 text-center">140 full days/year</td>
                   <td className="p-4 text-center">48 hrs/fortnight</td>
                 </tr>
                 <tr className="border-b border-gray-800 bg-gray-900">
                   <td className="p-4 font-medium">Post-Study Work Rights</td>
-                  <td className="p-4 text-center">2 years (3 for PhD)</td>
+                  <td className="p-4 text-center">18 months from Jan 2027 (3 yrs PhD)</td>
                   <td className="p-4 text-center">1 year (3 for STEM)</td>
                   <td className="p-4 text-center">Up to 3 years</td>
                   <td className="p-4 text-center">18 months</td>
-                  <td className="p-4 text-center">2-4 years</td>
+                  <td className="p-4 text-center">2-3 years</td>
                 </tr>
                 <tr className="border-b border-gray-800 bg-gray-800">
                   <td className="p-4 font-medium">Path to Residency</td>
@@ -432,11 +432,11 @@ export default function DestinationsPage() {
                 </tr>
                 <tr className="border-b border-gray-800 bg-gray-900">
                   <td className="p-4 font-medium">Average Living Costs (Monthly)</td>
-                  <td className="p-4 text-center">£1,000 - £1,500</td>
-                  <td className="p-4 text-center">$1,200 - $2,000</td>
-                  <td className="p-4 text-center">CAD 1,000 - 1,500</td>
-                  <td className="p-4 text-center">€850 - €1,000</td>
-                  <td className="p-4 text-center">AUD 1,800 - 2,500</td>
+                  <td className="p-4 text-center">£1,203 - £1,570</td>
+                  <td className="p-4 text-center">$1,500 - $2,500</td>
+                  <td className="p-4 text-center">CAD 1,950 (23,448/yr)</td>
+                  <td className="p-4 text-center">€992</td>
+                  <td className="p-4 text-center">AUD 2,475 (29,710/yr)</td>
                 </tr>
               </tbody>
             </table>

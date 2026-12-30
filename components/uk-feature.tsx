@@ -121,9 +121,9 @@ export default function UKFeature() {
                       </div>
                       <div>
                         <h3 className="font-bold text-lg mb-1">Cost of Living</h3>
-                        <p className="text-gray-600">Monthly expenses: £1,000-£1,500 (London costs are higher)</p>
+                        <p className="text-gray-600">Visa living-cost proof: £1,203/month outside London, £1,570/month in London (up to 9 months)</p>
                         <ul className="mt-2 space-y-1 text-sm text-gray-600">
-                          <li>• Accommodation: £500-£800/month</li>
+                          <li>• Accommodation: £550-£900/month</li>
                           <li>• Food: £200-£300/month</li>
                           <li>• Transport: £50-£100/month</li>
                         </ul>
@@ -138,8 +138,8 @@ export default function UKFeature() {
                         <h3 className="font-bold text-lg mb-1">Part-time Work Rules</h3>
                         <p className="text-gray-600">
                           International students can work up to 20 hours per week during term time and full-time during
-                          holidays. The National Minimum Wage is age-dependent, starting at £7.49/hour for 18-20
-                          year-olds and £10.42/hour for those 21 and over.
+                          holidays. The National Minimum Wage is age-dependent, £10.85/hour for 18-20
+                          year-olds and £12.71/hour for those 21 and over (from April 2026).
                         </p>
                       </div>
                     </div>
@@ -158,8 +158,8 @@ export default function UKFeature() {
                         <h3 className="font-bold text-lg mb-1">Visa Information</h3>
                         <p className="text-gray-600">
                           The Student visa (formerly Tier 4) requires a Confirmation of Acceptance for Studies (CAS)
-                          from your university, proof of funds for tuition and living costs (approximately £1,334 per
-                          month for living expenses in London, £1,023 outside London), and English language proficiency.
+                          from your university, proof of funds for tuition and living costs (£1,570 per
+                          month in London or £1,203 outside London, for up to 9 months), and English language proficiency.
                           Apply up to 6 months before your course starts.
                         </p>
                       </div>
@@ -172,8 +172,8 @@ export default function UKFeature() {
                       <div>
                         <h3 className="font-bold text-lg mb-1">Post-Study Work Opportunities</h3>
                         <p className="text-gray-600">
-                          The Graduate Route allows international students to stay and work in the UK for 2 years after
-                          completing a degree (3 years for PhD graduates), with no minimum salary requirement or job
+                          The Graduate Route allows international students to stay and work in the UK for 18 months after
+                          completing a degree, for applications from 1 January 2027 (3 years for PhD graduates), with no minimum salary requirement or job
                           sponsorship needed. This provides valuable international work experience and potential
                           pathways to longer-term work visas.
                         </p>

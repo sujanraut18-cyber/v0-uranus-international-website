@@ -119,9 +119,9 @@ export default function CanadaFeature() {
                       </div>
                       <div>
                         <h3 className="font-bold text-lg mb-1">Cost of Living</h3>
-                        <p className="text-gray-600">Monthly expenses: CAD 1,000-1,500 (varies by city)</p>
+                        <p className="text-gray-600">Monthly expenses: CAD 1,500-2,200 (Toronto and Vancouver cost more)</p>
                         <ul className="mt-2 space-y-1 text-sm text-gray-600">
-                          <li>• Accommodation: CAD 600-1,000/month</li>
+                          <li>• Accommodation: CAD 800-1,500/month</li>
                           <li>• Food: CAD 300-500/month</li>
                           <li>• Transport: CAD 80-150/month</li>
                         </ul>
@@ -135,9 +135,9 @@ export default function CanadaFeature() {
                       <div>
                         <h3 className="font-bold text-lg mb-1">Part-time Work Rules</h3>
                         <p className="text-gray-600">
-                          International students can work up to 20 hours per week during academic sessions and full-time
-                          during scheduled breaks without needing a separate work permit. The minimum wage varies by
-                          province, ranging from CAD 13-16 per hour.
+                          International students can work up to 24 hours per week off campus during academic sessions and full-time
+                          during scheduled breaks without needing a separate work permit. The minimum wage is set by each
+                          province.
                         </p>
                       </div>
                     </div>
@@ -156,7 +156,7 @@ export default function CanadaFeature() {
                         <h3 className="font-bold text-lg mb-1">Visa Information</h3>
                         <p className="text-gray-600">
                           The Study Permit requires a letter of acceptance from a Designated Learning Institution (DLI),
-                          proof of funds (tuition plus CAD 10,000 for living expenses), and a clean criminal record. The
+                          proof of funds (first-year tuition plus CAD 23,448 for living expenses, from 1 September 2026), and a clean criminal record. The
                           Student Direct Stream (SDS) offers faster processing for students from certain countries.
                         </p>
                       </div>
@@ -169,7 +169,7 @@ export default function CanadaFeature() {
                       <div>
                         <h3 className="font-bold text-lg mb-1">Immigration Pathway</h3>
                         <p className="text-gray-600">
-                          The Post-Graduation Work Permit (PGWP) allows graduates to work in Canada for up to 3 years,
+                          The Post-Graduation Work Permit (PGWP) allows graduates to work in Canada for up to 3 years for eligible programmes,
                           depending on the length of their study program. This Canadian work experience can
                           significantly improve chances for permanent residency through Express Entry or Provincial
                           Nominee Programs.

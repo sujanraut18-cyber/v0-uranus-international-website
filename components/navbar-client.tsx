@@ -1,5 +1,5 @@
 "use client"
-import { usePathname, useSearchParams } from "next/navigation"
+import { usePathname, useSearchParams, useRouter } from "next/navigation"
 import Link from "next/link"
 import { scrollToSection } from "@/utils/scroll-to-section"
 
@@ -16,22 +16,23 @@ export function NavbarClient({
   const pathname = usePathname()
   const searchParams = useSearchParams()
 
-  const handleNavigation = (href: string) => {
-    if (href.startsWith("/#")) {
-      // Handle hash links on the homepage
-      const sectionId = href.substring(2)
-      if (pathname === "/") {
-        scrollToSection(sectionId)
-      } else {
-        // Navigate to homepage then scroll
-        window.location.href = href
-      }
-    } else if (href.includes("#") && !href.startsWith("#")) {
-      // Handle hash links on other pages
-      window.location.href = href
+  const router = useRouter()
+
+  const handleNavigation = (href: string, e?: React.MouseEvent) => {
+    // Always close the mobile menu straight away
+    setIsOpen(false)
+    if (!href.includes("#")) return // normal page link: let Next.js open it instantly
+
+    e?.preventDefault()
+    const [path, sectionId] = href.split("#")
+    const targetPath = path || "/"
+    if (pathname === targetPath) {
+      window.history.replaceState(null, "", href)
+      scrollToSection(sectionId)
     } else {
-      // Regular navigation
-      setIsOpen(false)
+      // Open the page without a full reload, then jump to the section
+      router.push(href, { scroll: false })
+      scrollToSection(sectionId)
     }
   }
 
@@ -45,7 +46,7 @@ export function NavbarClient({
               <Link
                 href={item.href}
                 className="text-gray-700 hover:text-blue-600 font-medium"
-                onClick={() => handleNavigation(item.href)}
+                onClick={(e) => handleNavigation(item.href, e)}
               >
                 {item.label}
               </Link>
@@ -58,7 +59,7 @@ export function NavbarClient({
 
       {/* Mobile menu */}
       <div
-        className={`md:hidden fixed inset-0 bg-white z-50 transform ${isOpen ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out`}
+        className={`md:hidden fixed inset-0 bg-white z-50 ${isOpen ? "block" : "hidden"}`}
       >
         <div className="flex justify-end p-4">
           <button onClick={() => setIsOpen(false)} className="text-gray-500 hover:text-gray-700">
@@ -80,7 +81,7 @@ export function NavbarClient({
                 <Link
                   href={item.href}
                   className="text-gray-700 hover:text-blue-600 font-medium text-lg"
-                  onClick={() => handleNavigation(item.href)}
+                  onClick={(e) => handleNavigation(item.href, e)}
                 >
                   {item.label}
                 </Link>

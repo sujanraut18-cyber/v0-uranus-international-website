@@ -1,6 +1,14 @@
+import type React from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import UKFeature from "@/components/uk-feature"
+import USAFeature from "@/components/usa-feature"
+import CanadaFeature from "@/components/canada-feature"
+import GermanyFeature from "@/components/germany-feature"
+import AustraliaFeature from "@/components/australia-feature"
+
+const DEEP: Record<string, React.ComponentType> = { uk: UKFeature, usa: USAFeature, canada: CanadaFeature, australia: AustraliaFeature, germany: GermanyFeature }
 import { Button } from "@/components/ui/button"
 import { CheckCircle2, GraduationCap, CalendarDays, FileText, ClipboardList, MessageCircle, Wallet } from "lucide-react"
 
@@ -216,6 +224,8 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           </p>
         </div>
       </section>
+
+      {DEEP[country] && (() => { const Deep = DEEP[country]; return <Deep /> })()}
 
       <section className="py-12 bg-navy-950 text-white">
         <div className="container mx-auto px-4 text-center">

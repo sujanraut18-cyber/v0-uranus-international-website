@@ -1,465 +1,240 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Check, GraduationCap, FileText, Plane, BookOpen, ArrowRight, Users, Award, Globe } from "lucide-react"
-import ServiceCard from "@/components/service-card"
+import {
+  ArrowRight, ArrowUpRight, Compass, FileSearch, PenLine, ShieldCheck, Plane, MessageCircle,
+  Landmark, Wallet, Briefcase, CalendarDays, BellRing, Scale, Mic, BookOpenCheck,
+} from "lucide-react"
 import WhatsAppButton from "@/components/whatsapp-button"
-import ScrollAnimations from "@/components/scroll-animations"
-import UKFeature from "@/components/uk-feature"
-import USAFeature from "@/components/usa-feature"
-import CanadaFeature from "@/components/canada-feature"
-import GermanyFeature from "@/components/germany-feature"
-import AustraliaFeature from "@/components/australia-feature"
+
+const WA = "https://wa.me/9779714040196?text=" + encodeURIComponent("Hello, I'd like a free profile review for studying abroad.")
+
+const countries = [
+  { code: "uk", name: "United Kingdom", flag: "/images/flags/uk-flag.png", img: "/images/uk-destination.jpeg", funds: "£1,203–£1,570 / month", work: "20 hrs / week in term", post: "18 months (from Jan 2027)", intakes: "Jan · May · Sep" },
+  { code: "usa", name: "United States", flag: "/images/flags/usa-flag.png", img: "/images/usa-destination.png", funds: "Set by your university (I-20)", work: "On-campus, 20 hrs / week", post: "OPT 12 months, up to 36 for STEM", intakes: "Aug/Sep · Jan" },
+  { code: "canada", name: "Canada", flag: "/images/flags/canada-flag.png", img: "/images/canada-destination.jpeg", funds: "CAD 23,448 / year", work: "24 hrs / week off campus", post: "PGWP up to 3 years", intakes: "Sep · Jan · May" },
+  { code: "australia", name: "Australia", flag: "/images/flags/australia-flag.png", img: "/images/australia-destination.png", funds: "AUD 29,710 / year", work: "48 hrs / fortnight", post: "2–3 years", intakes: "Feb · Jul · Nov" },
+  { code: "germany", name: "Germany", flag: "/images/flags/germany-flag.png", img: "/images/germany-destination.png", funds: "€11,904 blocked account", work: "140 full days / year", post: "18 months to find a job", intakes: "Oct · Apr" },
+]
+
+const updates = [
+  { date: "1 Jan 2027", country: "UK", text: "Graduate visa cut from 2 years to 18 months for Bachelor's and Master's graduates. PhD stays 3 years." },
+  { date: "30 Nov 2026", country: "UK", text: "Student visa living-cost proof rises to £1,570/month in London and £1,203/month elsewhere." },
+  { date: "1 Sep 2026", country: "Canada", text: "Proof of funds for a single student rises to CAD 23,448 for the first year, plus tuition and travel." },
+  { date: "1 Jul 2026", country: "Australia", text: "Student visa (subclass 500) application fee is now AUD 2,500." },
+]
+
+const steps = [
+  { icon: Compass, title: "Profile review", text: "Grades, gap years, English score and budget, assessed honestly in one sitting. You learn where you really stand." },
+  { icon: FileSearch, title: "Shortlist", text: "Universities and courses matched to your profile, career goal and budget, with entry requirements checked course by course." },
+  { icon: PenLine, title: "Applications & SOP", text: "Applications prepared with you, and a Statement of Purpose that tells your own story, not a template." },
+  { icon: Mic, title: "Credibility & visa interview", text: "Mock interviews on your course, university, funding and plans until your answers are clear and consistent." },
+  { icon: ShieldCheck, title: "Visa file", text: "Financial documents, sponsor papers and forms checked against the latest official rules before you submit." },
+  { icon: Plane, title: "Pre-departure", text: "Accommodation, insurance, travel and what to do in your first week, so you land ready." },
+]
+
+const principles = [
+  { icon: Scale, title: "Honest advice first", text: "If a country, course or budget won't work for your profile, we tell you before you spend money." },
+  { icon: BellRing, title: "Rules tracked every month", text: "Visa funds, work rights and post-study rules change often. We check official sources, not old blog posts." },
+  { icon: BookOpenCheck, title: "Genuine documents only", text: "We never submit false papers. A clean, genuine file is the strongest file." },
+]
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
-      <ScrollAnimations />
       <WhatsAppButton />
 
-      {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center pt-16">
-        <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
-          
-        </div>
-
-        <div className="container relative z-10 mx-auto px-4 lg:px-8">
-          <div className="max-w-4xl space-y-8">
-            {/* Trust Badge */}
-            <div className="inline-flex items-center rounded-sm border px-4 py-2 text-sm font-semibold border-gold-400/60 text-white bg-navy-800/80 backdrop-blur-sm">
-              <Award className="h-4 w-4 mr-2 text-gold-400" />
-              
-              Guiding Nepali students toward quality education in the UK and Germany.
-            </div>
-
-            {/* Main Headline */}
-            <div className="space-y-4">
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
-                Your Dream,
-                <br />
-                <span className="italic text-gold-300">Our Direction</span>
-              </h1>
-              <span className="gold-rule" />
-              <p className="eyebrow">Expert guidance for global education</p>
-            </div>
-
-            {/* Value Proposition */}
-            <p className="text-lg md:text-xl text-gray-200 max-w-3xl leading-relaxed">
-              Based in Kathmandu, we guide ambitious Nepali students to achieve their dreams of studying in the
-              <span className="text-white font-semibold"> UK, USA, Canada, Germany, and Australia</span>. With honest
-              guidance and support at every step.
+      {/* HERO */}
+      <section className="relative overflow-hidden hero-pattern text-white">
+        <div className="container mx-auto px-4 lg:px-8 py-20 md:py-28 grid lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-7 space-y-8">
+            <span className="eyebrow">Study abroad consultancy · New Baneshwor, Kathmandu</span>
+            <h1 className="text-5xl md:text-7xl">
+              Your dream,
+              <br />
+              <span className="italic text-gold-300">our direction.</span>
+            </h1>
+            <span className="gold-rule" />
+            <p className="text-lg md:text-xl text-navy-100 max-w-2xl leading-relaxed">
+              Clear, honest guidance for Nepali students heading to the UK, USA, Canada, Australia and Germany. We cover
+              the shortlist, the SOP, the credibility interview and the visa file, all checked against the latest rules.
             </p>
-
-            {/* Key Benefits */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
-              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-sm p-4">
-                <Users className="h-6 w-6 text-gold-300" />
-                <div>
-                  <div className="text-white font-semibold">Personal Guidance</div>
-                  <div className="text-gray-300 text-sm">One-to-one counselling</div>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-sm p-4">
-                <Award className="h-6 w-6 text-gold-300" />
-                <div>
-                  <div className="text-white font-semibold">Visa Support</div>
-                  <div className="text-gray-300 text-sm">Documents & interview prep</div>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-sm p-4">
-                <Globe className="h-6 w-6 text-gold-300" />
-                <div>
-                  <div className="text-white font-semibold">5 Countries</div>
-                  <div className="text-gray-300 text-sm">Study Destinations</div>
-                </div>
-              </div>
-            </div>
-
-            {/* Call to Action */}
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Link href="/contact">
-                <Button
-                  size="lg"
-                  className="bg-red-600 hover:bg-red-700 text-white font-semibold text-base px-8 py-6 shadow-lg"
-                >
-                  Book Free Consultation
-                  <ArrowRight className="ml-2 h-5 w-5" />
+            <div className="flex flex-col sm:flex-row gap-4">
+              <a href={WA} target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-navy-950">
+                  Free profile review <MessageCircle className="ml-2 h-5 w-5" />
                 </Button>
-              </Link>
+              </a>
               <Link href="/destinations">
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="border-white text-white hover:bg-white/20 text-base px-8 py-6 backdrop-blur-sm"
-                >
-                  Explore Study Destinations
-                  <Globe className="ml-2 h-5 w-5" />
+                <Button size="lg" variant="outline" className="w-full sm:w-auto bg-transparent border-gold-400/60 text-white hover:bg-white/10 hover:text-white">
+                  Compare destinations <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </Link>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* About Us Preview Section */}
-      <section id="about" className="py-24 bg-white">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-16 items-center">
-            <div className="fade-in-up">
-              <div className="relative">
-                <div className="absolute -top-6 -left-6 w-24 h-24 bg-navy-50 rounded-sm z-0"></div>
-                <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-gold-50 rounded-sm z-0"></div>
-                <div className="relative z-10">
-                  <Image
-                    src="/images/graduate-freedom.png"
-                    alt="Graduate celebrating success"
-                    width={600}
-                    height={600}
-                    className="rounded-lg shadow-xl object-cover"
-                  />
-                </div>
-                <div className="absolute -bottom-10 -left-10 bg-white p-4 rounded-sm shadow-lg z-20">
-                  <div className="flex items-center gap-3">
-                    <div className="bg-navy-50 p-2 rounded-full">
-                      <GraduationCap className="h-8 w-8 text-navy-600" />
-                    </div>
-                    <div>
-                      <div className="text-sm text-gray-500">Established</div>
-                      <div className="font-bold text-navy-800">2025</div>
-                      <div className="text-xs text-gray-500">Kathmandu, Nepal</div>
-                    </div>
-                  </div>
-                </div>
+          {/* Intake panel */}
+          <div className="lg:col-span-5">
+            <div className="border border-gold-400/30 bg-navy-900/70 p-6 md:p-8">
+              <div className="flex items-center justify-between">
+                <span className="eyebrow">Upcoming intakes</span>
+                <CalendarDays className="h-5 w-5 text-gold-400" />
               </div>
-            </div>
-
-            <div className="space-y-6 fade-in-up">
-              <div className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold border-navy-200 text-navy-800">
-                About Us
-              </div>
-
-              <h2 className="text-4xl font-bold tracking-tight gradient-text">Your Partner in Global Education</h2>
-
-              <p className="text-gray-600 text-lg">
-                Based in Kathmandu, we guide Nepali students who dream of studying in the UK, USA, Canada, Germany, and
-                Australia. Our mission goes beyond applications—we prepare you to thrive abroad with honest guidance and
-                lifelong support.
-              </p>
-
-              <ul className="space-y-4 mt-8">
-                {[
-                  "Personalized guidance tailored to your unique goals and circumstances",
-                  "Up-to-date knowledge of visa policies and university requirements",
-                  "Comprehensive support from application to arrival and beyond",
-                  "Focus on courses with strong career prospects and opportunities",
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start">
-                    <div className="mr-4 mt-1 bg-red-50 p-1 rounded-full">
-                      <Check className="h-4 w-4 text-red-600" />
-                    </div>
-                    <span className="text-gray-700">{item}</span>
+              <ul className="mt-6 divide-y divide-white/10">
+                {countries.map((c) => (
+                  <li key={c.code}>
+                    <Link href={`/destinations/${c.code}`} className="flex items-center justify-between py-3 group">
+                      <span className="flex items-center gap-3">
+                        <span className="relative h-5 w-8 overflow-hidden">
+                          <Image src={c.flag} alt="" fill className="object-cover" />
+                        </span>
+                        <span className="text-white group-hover:text-gold-300">{c.name}</span>
+                      </span>
+                      <span className="text-sm text-navy-200">{c.intakes}</span>
+                    </Link>
                   </li>
                 ))}
               </ul>
-
-              <div className="pt-6">
-                <Link href="/about">
-                  <Button variant="outline" className="border-red-300 text-navy-800 hover:bg-red-50 group">
-                    Learn More About Us
-                    <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </Button>
-                </Link>
-              </div>
+              <p className="mt-6 text-xs text-navy-300">Main intakes shown. Dates vary by university and course.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* UK Feature Section */}
-      <UKFeature />
-
-      {/* USA Feature Section */}
-      <USAFeature />
-
-      {/* Canada Feature Section */}
-      <CanadaFeature />
-
-      {/* Germany Feature Section */}
-      <GermanyFeature />
-
-      {/* Australia Feature Section */}
-      <AustraliaFeature />
-
-      {/* Study Destinations Preview */}
-      <section id="study-destinations" className="py-24 bg-navy-950 text-white">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center mb-16 fade-in-up">
-            <div className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold border-gray-700 text-gray-300 mb-4">
-              Study Destinations
+      {/* POLICY UPDATES */}
+      <section className="bg-navy-950 text-white border-t border-gold-400/20">
+        <div className="container mx-auto px-4 lg:px-8 py-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span className="eyebrow">Policy watch</span>
+              <h2 className="mt-3 text-3xl md:text-4xl">What changed for students</h2>
             </div>
+            <Link href="/resources" className="text-gold-300 hover:text-gold-200 inline-flex items-center text-sm font-semibold">
+              Official sources <ArrowUpRight className="ml-1 h-4 w-4" />
+            </Link>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
+            {updates.map((u) => (
+              <div key={u.text} className="bg-navy-950 p-6">
+                <div className="flex items-center gap-3 text-xs">
+                  <span className="text-gold-400 font-semibold tracking-wider uppercase">{u.country}</span>
+                  <span className="text-navy-300">{u.date}</span>
+                </div>
+                <p className="mt-3 text-navy-100 leading-relaxed">{u.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
-            <h2 className="text-4xl font-bold tracking-tight text-white section-heading">
-              Top Global Study Destinations
-            </h2>
-
-            <p className="mt-8 text-gray-300 max-w-2xl mx-auto text-lg">
-              We help students apply to top universities in these popular destinations, focusing on applied and
-              industry-relevant courses with excellent career prospects.
+      {/* COMPARISON */}
+      <section className="py-20 md:py-28">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-3xl">
+            <span className="eyebrow">Compare at a glance</span>
+            <h2 className="mt-3 text-4xl md:text-5xl text-navy-900">Five countries. The numbers that decide.</h2>
+            <p className="mt-4 text-navy-600 text-lg">
+              The money you must show for the visa, how much you can work, and how long you can stay after graduating.
+              Checked against official sources in December 2026.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 fade-in-up">
-            {/* UK Card */}
-            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
-              <div className="relative h-64">
-                <Image src="/images/uk-destination.jpeg" alt="United Kingdom" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
-                <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
-                  <div className="h-16 w-24 relative">
-                    <Image
-                      src="/images/flags/uk-flag.png"
-                      alt="UK Flag"
-                      fill
-                      className="object-cover rounded-md shadow-lg"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold text-white">United Kingdom</h3>
-                    <p className="text-gray-300">World-class education with global recognition</p>
+          <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+            {countries.map((c) => (
+              <Link key={c.code} href={`/destinations/${c.code}`} className="group bg-white border border-navy-100 hover:border-gold-400 transition-colors flex flex-col">
+                <div className="relative h-40 overflow-hidden">
+                  <Image src={c.img} alt={c.name} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent" />
+                  <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between">
+                    <h3 className="text-2xl text-white">{c.name}</h3>
+                    <span className="relative h-5 w-8 overflow-hidden shrink-0">
+                      <Image src={c.flag} alt="" fill className="object-cover" />
+                    </span>
                   </div>
                 </div>
-              </div>
-              <div className="p-6">
-                <div className="mb-6">
-                  <h4 className="text-xl font-semibold mb-2 text-red-400">Key Highlights</h4>
-                  <ul className="space-y-2 text-gray-300">
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>Prestigious universities with centuries of academic excellence</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>Shorter degree programs (3 years Bachelor's, 1 year Master's)</span>
-                    </li>
-                  </ul>
+                <dl className="p-5 space-y-4 text-sm flex-1">
+                  <div className="flex gap-3"><Wallet className="h-5 w-5 text-gold-500 shrink-0" /><div><dt className="text-navy-400 text-xs uppercase tracking-wider">Living funds</dt><dd className="text-navy-900 font-semibold">{c.funds}</dd></div></div>
+                  <div className="flex gap-3"><Briefcase className="h-5 w-5 text-gold-500 shrink-0" /><div><dt className="text-navy-400 text-xs uppercase tracking-wider">Work while studying</dt><dd className="text-navy-900 font-semibold">{c.work}</dd></div></div>
+                  <div className="flex gap-3"><Landmark className="h-5 w-5 text-gold-500 shrink-0" /><div><dt className="text-navy-400 text-xs uppercase tracking-wider">After graduation</dt><dd className="text-navy-900 font-semibold">{c.post}</dd></div></div>
+                </dl>
+                <div className="px-5 pb-5 text-sm font-semibold text-gold-600 inline-flex items-center">
+                  Full guide <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </div>
-                <Link href="/destinations/uk">
-                  <Button className="w-full bg-red-600 hover:bg-red-700 text-white">Explore UK Study Options</Button>
-                </Link>
-              </div>
-            </div>
-
-            {/* USA Card */}
-            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
-              <div className="relative h-64">
-                <Image src="/images/usa-destination.png" alt="United States" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
-                <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
-                  <div className="h-16 w-24 relative">
-                    <Image
-                      src="/images/flags/usa-flag.png"
-                      alt="USA Flag"
-                      fill
-                      className="object-cover rounded-md shadow-lg"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold text-white">United States</h3>
-                    <p className="text-gray-300">Flexible education with research excellence</p>
-                  </div>
-                </div>
-              </div>
-              <div className="p-6">
-                <div className="mb-6">
-                  <h4 className="text-xl font-semibold mb-2 text-blue-400">Key Highlights</h4>
-                  <ul className="space-y-2 text-gray-300">
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>Diverse range of institutions and specialized programs</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>Cutting-edge research facilities and innovation hubs</span>
-                    </li>
-                  </ul>
-                </div>
-                <Link href="/destinations/usa">
-                  <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">Explore USA Study Options</Button>
-                </Link>
-              </div>
-            </div>
-
-            {/* Canada Card */}
-            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
-              <div className="relative h-64">
-                <Image src="/images/canada-destination.jpeg" alt="Canada" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
-                <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
-                  <div className="h-16 w-24 relative">
-                    <Image
-                      src="/images/flags/canada-flag.png"
-                      alt="Canada Flag"
-                      fill
-                      className="object-cover rounded-md shadow-lg"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold text-white">Canada</h3>
-                    <p className="text-gray-300">Quality education with immigration pathways</p>
-                  </div>
-                </div>
-              </div>
-              <div className="p-6">
-                <div className="mb-6">
-                  <h4 className="text-xl font-semibold mb-2 text-red-400">Key Highlights</h4>
-                  <ul className="space-y-2 text-gray-300">
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>High-quality education with practical learning approach</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>Clear pathway to permanent residency</span>
-                    </li>
-                  </ul>
-                </div>
-                <Link href="/destinations/canada">
-                  <Button className="w-full bg-red-600 hover:bg-red-700 text-white">
-                    Explore Canada Study Options
-                  </Button>
-                </Link>
-              </div>
-            </div>
-
-            {/* Germany Card */}
-            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
-              <div className="relative h-64">
-                <Image src="/images/germany-destination.png" alt="Germany" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
-                <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
-                  <div className="h-16 w-24 relative">
-                    <Image
-                      src="/images/flags/germany-flag.png"
-                      alt="Germany Flag"
-                      fill
-                      className="object-cover rounded-md shadow-lg"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold text-white">Germany</h3>
-                    <p className="text-gray-300">Tuition-free education with strong economy</p>
-                  </div>
-                </div>
-              </div>
-              <div className="p-6">
-                <div className="mb-6">
-                  <h4 className="text-xl font-semibold mb-2 text-gold-300">Key Highlights</h4>
-                  <ul className="space-y-2 text-gray-300">
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>No tuition fees at public universities (only semester fees)</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span>Strong industry connections and practical education</span>
-                    </li>
-                  </ul>
-                </div>
-                <Link href="/destinations/germany">
-                  <Button className="w-full bg-yellow-600 hover:bg-yellow-700 text-white">
-                    Explore Germany Study Options
-                  </Button>
-                </Link>
-              </div>
-            </div>
+              </Link>
+            ))}
           </div>
-
-          <div className="text-center mt-12 fade-in-up">
-            <Link href="/destinations">
-              <Button className="bg-red-600 hover:bg-red-700 text-white">
-                View All Destinations
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
-            </Link>
-          </div>
+          <p className="mt-6 text-xs text-navy-400">Rules change. We confirm the latest figures for your case in your counselling session.</p>
         </div>
       </section>
 
-      {/* Services Section */}
-      <section id="services" className="py-24 bg-white">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center mb-16 fade-in-up">
-            <div className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold border-navy-200 text-navy-800 mb-4">
-              Our Services
-            </div>
-
-            <h2 className="text-4xl font-bold tracking-tight gradient-text section-heading">
-              Comprehensive Support Services
-            </h2>
-
-            <p className="mt-8 text-gray-600 max-w-2xl mx-auto text-lg">
-              From initial counseling to pre-departure guidance, we provide end-to-end support for your international
-              education journey, with a focus on applied and industry-relevant programs.
+      {/* ABOUT / PRINCIPLES */}
+      <section id="about" className="py-20 md:py-28 bg-white border-y border-navy-100">
+        <div className="container mx-auto px-4 lg:px-8 grid lg:grid-cols-12 gap-12">
+          <div className="lg:col-span-5">
+            <span className="eyebrow">About Uranus</span>
+            <h2 className="mt-3 text-4xl md:text-5xl text-navy-900">Honest about chances. Precise about rules.</h2>
+            <span className="gold-rule mt-6" />
+            <p className="mt-6 text-navy-600 text-lg leading-relaxed">
+              Uranus International Education is a Kathmandu consultancy built on one idea: every student deserves advice
+              that is honest about their chances and precise about the rules.
+              We stay with you from the first conversation to the day you fly.
             </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 fade-in-up">
-            <ServiceCard
-              title="Education Counseling"
-              description="Personalized guidance to help you choose the right course and university based on your career goals and qualifications."
-              icon={<GraduationCap className="h-8 w-8 text-navy-600" />}
-            />
-            <ServiceCard
-              title="Application Assistance"
-              description="Complete support with university applications, personal statements, and documents to maximize your chances of acceptance."
-              icon={<FileText className="h-8 w-8 text-navy-600" />}
-            />
-            <ServiceCard
-              title="Visa Guidance"
-              description="Expert advice on visa requirements, application process, and interview preparation."
-              icon={<Plane className="h-8 w-8 text-navy-600" />}
-            />
-            <ServiceCard
-              title="Pre-Departure Support"
-              description="Comprehensive guidance on accommodation, travel, and settling in a new country for a smooth transition."
-              icon={<BookOpen className="h-8 w-8 text-navy-600" />}
-            />
-          </div>
-
-          <div className="text-center mt-12 fade-in-up">
-            <Link href="/services">
-              <Button className="bg-navy-800 hover:bg-navy-900 text-white">
-                Explore All Services
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
+            <Link href="/contact" className="mt-8 inline-flex items-center text-gold-600 font-semibold">
+              Visit our office in New Baneshwor <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
+          </div>
+          <div className="lg:col-span-7 grid sm:grid-cols-3 gap-6">
+            {principles.map((p) => (
+              <div key={p.title} className="border-t-2 border-gold-500 pt-6">
+                <p.icon className="h-7 w-7 text-gold-500" />
+                <h3 className="mt-4 text-2xl text-navy-900">{p.title}</h3>
+                <p className="mt-3 text-navy-600 leading-relaxed">{p.text}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
+      {/* PROCESS / SERVICES */}
+      <section id="services" className="py-20 md:py-28">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-3xl">
+            <span className="eyebrow">How we work</span>
+            <h2 className="mt-3 text-4xl md:text-5xl text-navy-900">Six steps from first meeting to departure</h2>
+          </div>
+          <ol className="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-navy-100 border border-navy-100">
+            {steps.map((s, i) => (
+              <li key={s.title} className="bg-[#fbfaf7] p-8">
+                <div className="flex items-start justify-between">
+                  <span className="font-display text-5xl text-gold-400 leading-none">{String(i + 1).padStart(2, "0")}</span>
+                  <s.icon className="h-6 w-6 text-navy-400" />
+                </div>
+                <h3 className="mt-6 text-2xl text-navy-900">{s.title}</h3>
+                <p className="mt-3 text-navy-600 leading-relaxed">{s.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
-      {/* CTA Section */}
-      <section className="py-16 bg-navy-600 text-white">
-        <div className="container text-center">
-          <h2 className="text-3xl font-bold tracking-tight mb-4">Ready to Begin Your Global Education Journey?</h2>
-          <p className="max-w-2xl mx-auto text-gray-200 mb-8">
-            Contact us today to book a free consultation with our expert counselors and take the first step towards your
-            international education.
+      {/* CTA */}
+      <section className="hero-pattern text-white">
+        <div className="container mx-auto px-4 lg:px-8 py-20 text-center">
+          <span className="eyebrow">Start here</span>
+          <h2 className="mt-4 text-4xl md:text-6xl">Know your real options in one conversation.</h2>
+          <p className="mt-6 text-navy-100 max-w-2xl mx-auto text-lg">
+            Send your latest results, English score and budget on WhatsApp. We will tell you honestly which countries and
+            courses fit, and what it will cost.
           </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link href="/contact">
-              <Button size="lg" className="bg-red-600 hover:bg-red-700 text-white font-semibold w-full sm:w-auto">
-                Book a Free Consultation
+          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+            <a href={WA} target="_blank" rel="noopener noreferrer">
+              <Button size="lg" className="w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-navy-950">
+                Message us on WhatsApp <MessageCircle className="ml-2 h-5 w-5" />
               </Button>
-            </Link>
-            <Link href="/services">
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-white text-white hover:bg-white/20 w-full sm:w-auto"
-              >
-                Explore Our Services
+            </a>
+            <Link href="/contact">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto bg-transparent border-gold-400/60 text-white hover:bg-white/10 hover:text-white">
+                Book an office visit
               </Button>
             </Link>
           </div>

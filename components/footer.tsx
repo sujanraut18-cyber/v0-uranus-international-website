@@ -155,53 +155,18 @@ export default function Footer() {
               </li>
               <li className="flex items-center">
                 <Phone className="mr-3 h-5 w-5 text-gold-500" />
-                <Link href="tel:+9771234567890" className="text-gray-300 hover:text-white">
-                  +977 1234 567 890
+                <Link href="tel:+9779861217797" className="text-gray-300 hover:text-white">
+                  +977 986-1217797
                 </Link>
               </li>
               <li className="flex items-center">
                 <Mail className="mr-3 h-5 w-5 text-gold-500" />
-                <Link href="mailto:info@uranusinternational.edu.np" className="text-gray-300 hover:text-white">
-                  info@uranusinternational.edu.np
+                <Link href="mailto:info@uranusnepal.asia" className="text-gray-300 hover:text-white">
+                  info@uranusnepal.asia
                 </Link>
               </li>
             </ul>
 
-            <div className="mt-8">
-              <h3 className="text-lg font-semibold mb-4 relative inline-block">
-                Certifications
-                <span className="absolute bottom-0 left-0 w-12 h-0.5 bg-gold-500 -mb-2"></span>
-              </h3>
-              <div className="flex gap-4 mt-6">
-                <div className="bg-navy-800 p-2 rounded-md">
-                  <Image
-                    src="/placeholder.svg?height=40&width=80"
-                    alt="Certification 1"
-                    width={80}
-                    height={40}
-                    className="object-contain"
-                  />
-                </div>
-                <div className="bg-navy-800 p-2 rounded-md">
-                  <Image
-                    src="/placeholder.svg?height=40&width=80"
-                    alt="Certification 2"
-                    width={80}
-                    height={40}
-                    className="object-contain"
-                  />
-                </div>
-                <div className="bg-navy-800 p-2 rounded-md">
-                  <Image
-                    src="/placeholder.svg?height=40&width=80"
-                    alt="Certification 3"
-                    width={80}
-                    height={40}
-                    className="object-contain"
-                  />
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 

@@ -102,8 +102,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold">Phone</h3>
                     <p className="text-gray-600">
-                      <Link href="tel:+9771234567890" className="hover:text-navy-600">
-                        +977 1234 567 890
+                      <Link href="tel:+9779861217797" className="hover:text-navy-600">
+                        +977 986-1217797
                       </Link>
                     </p>
                   </div>
@@ -114,8 +114,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold">Email</h3>
                     <p className="text-gray-600">
-                      <Link href="mailto:info@uranusinternational.edu.np" className="hover:text-navy-600">
-                        info@uranusinternational.edu.np
+                      <Link href="mailto:info@uranusnepal.asia" className="hover:text-navy-600">
+                        info@uranusnepal.asia
                       </Link>
                     </p>
                   </div>

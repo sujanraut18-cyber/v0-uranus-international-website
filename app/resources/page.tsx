@@ -1,4 +1,4 @@
-import { ExternalLink, Landmark, GraduationCap, Award, Trophy, Search, Home, Languages, FileCheck } from "lucide-react"
+import { ExternalLink, Landmark, GraduationCap, Award, Trophy, Search, Home, Languages, FileCheck, MapPin, Plane } from "lucide-react"
 
 export const metadata = {
   title: "Useful Links for Students | Uranus International Education",
@@ -73,6 +73,72 @@ const groups: { title: string; icon: any; links: L[] }[] = [
     ],
   },
   {
+    title: "UK essentials",
+    icon: MapPin,
+    links: [
+      { name: "UK Student visa", note: "GOV.UK – apply, fees, money you need", url: "https://www.gov.uk/student-visa" },
+      { name: "Immigration Health Surcharge (IHS)", note: "GOV.UK – NHS healthcare for visa holders", url: "https://www.gov.uk/healthcare-immigration-application" },
+      { name: "TB test for UK visa", note: "GOV.UK – approved clinics", url: "https://www.gov.uk/tb-test-visa" },
+      { name: "UK eVisa", note: "GOV.UK – view and prove your status", url: "https://www.gov.uk/evisa" },
+      { name: "Register with a GP (doctor)", note: "NHS", url: "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" },
+      { name: "16-25 Railcard", note: "1/3 off UK train fares", url: "https://www.16-25railcard.co.uk" },
+    ],
+  },
+  {
+    title: "USA essentials",
+    icon: MapPin,
+    links: [
+      { name: "F-1 student visa", note: "U.S. Department of State", url: "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html" },
+      { name: "DS-160 visa form", note: "Online non-immigrant visa application", url: "https://ceac.state.gov/genniv/" },
+      { name: "Pay the I-901 SEVIS fee", note: "Study in the States", url: "https://studyinthestates.dhs.gov/students/pay-the-i-901-sevis-fee" },
+      { name: "U.S. Embassy Nepal", note: "Visa appointments in Kathmandu", url: "https://np.usembassy.gov" },
+      { name: "Health insurance", note: "Usually through your university – check its international office", url: "https://studyinthestates.dhs.gov" },
+    ],
+  },
+  {
+    title: "Canada essentials",
+    icon: MapPin,
+    links: [
+      { name: "Study permit", note: "IRCC – how to apply", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html" },
+      { name: "Biometrics", note: "IRCC – fingerprints and photo", url: "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/biometrics.html" },
+      { name: "Working while studying", note: "IRCC – off-campus work rules", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html" },
+      { name: "Health insurance", note: "Each province differs – check your school's student plan", url: "https://www.educanada.ca" },
+    ],
+  },
+  {
+    title: "Australia essentials",
+    icon: MapPin,
+    links: [
+      { name: "Student visa (subclass 500)", note: "Department of Home Affairs", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500" },
+      { name: "Overseas Student Health Cover (OSHC)", note: "Compare health insurers – privatehealth.gov.au", url: "https://www.privatehealth.gov.au" },
+      { name: "Work rights & pay", note: "Fair Work Ombudsman – visa holders", url: "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants" },
+      { name: "Entering Australia", note: "Australian Border Force – what you can bring", url: "https://www.abf.gov.au/entering-and-leaving-australia" },
+    ],
+  },
+  {
+    title: "Germany essentials",
+    icon: MapPin,
+    links: [
+      { name: "German Embassy Kathmandu", note: "Student visa appointments and checklists", url: "https://kathmandu.diplo.de/np-en" },
+      { name: "Expatrio", note: "Blocked account + health insurance", url: "https://www.expatrio.com" },
+      { name: "Fintiba", note: "Blocked account + health insurance", url: "https://www.fintiba.com" },
+      { name: "TK health insurance", note: "Public health insurance for students", url: "https://www.tk.de/en" },
+      { name: "Anabin", note: "Check if your degree/university is recognised", url: "https://anabin.kmk.org" },
+    ],
+  },
+  {
+    title: "Travel & documents from Nepal",
+    icon: Plane,
+    links: [
+      { name: "Department of Passports", note: "New passport and status check", url: "https://nepalpassport.gov.np" },
+      { name: "Department of Immigration Nepal", note: "Departure rules", url: "https://www.immigration.gov.np" },
+      { name: "Nepal No Objection Certificate (NOC)", note: "Ministry of Education", url: "https://noc.moest.gov.np" },
+      { name: "Google Flights", note: "Compare flight prices", url: "https://www.google.com/travel/flights" },
+      { name: "Skyscanner", note: "Compare airlines", url: "https://www.skyscanner.com" },
+      { name: "IATA Travel Centre", note: "Passport, visa and health rules for travel", url: "https://www.iatatravelcentre.com" },
+    ],
+  },
+  {
     title: "English tests",
     icon: Languages,
     links: [
@@ -101,7 +167,7 @@ export default function ResourcesPage() {
           <h1 className="mt-4 text-5xl md:text-6xl">Useful links</h1>
           <span className="gold-rule mt-6" />
           <p className="mt-6 text-lg text-navy-100 max-w-2xl">
-            Official visa pages, scholarships, rankings, university finders and accommodation, all in one place.
+            Official visa pages, scholarships, rankings, university finders, accommodation, insurance and travel, country by country.
             Always check the official page before you apply.
           </p>
         </div>

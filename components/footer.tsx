@@ -35,14 +35,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
             <div className="mb-6">
-              <div className="relative h-20 w-20 bg-white rounded-full p-1">
-                <Image
-                  src="/images/logo.png"
-                  alt="Uranus International Education Logo"
-                  fill
-                  className="object-contain"
-                />
-              </div>
+              <Image src="/images/logo-wordmark-light.png" alt="Uranus International Education" width={1204} height={324} className="h-14 w-auto" />
             </div>
 
             <p className="text-gray-300 mb-6">

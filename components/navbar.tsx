@@ -92,8 +92,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <Image src="/images/logo.png" alt="Uranus International" width={50} height={50} />
-            <span className="ml-3 leading-tight"><span className="block font-display text-2xl font-semibold text-navy-900">Uranus</span><span className="block text-[10px] tracking-[0.25em] uppercase text-gold-600 font-semibold">International Education</span></span>
+            <Image src="/images/logo-wordmark.png" alt="Uranus International Education – Achieve Beyond" width={1204} height={324} priority className="h-11 md:h-12 w-auto" />
           </Link>
 
           {/* Mobile menu button */}

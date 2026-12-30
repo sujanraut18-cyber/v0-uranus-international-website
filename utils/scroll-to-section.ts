@@ -12,10 +12,11 @@ export function scrollToSection(sectionId: string): void {
       // Remove smooth scrolling behavior for immediate navigation
       window.scrollTo({
         top: offsetPosition,
+        behavior: "instant" as ScrollBehavior,
         // Removed smooth behavior for instant scrolling
       })
     } else {
       console.log(`Section with ID "${sectionId}" not found`)
     }
-  }, 100) // Reduced delay for faster response
+  }, 0)
 }

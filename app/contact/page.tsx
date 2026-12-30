@@ -102,8 +102,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold">Phone</h3>
                     <p className="text-gray-600">
-                      <Link href="tel:+9779861217797" className="hover:text-navy-600">
-                        +977 986-1217797
+                      <Link href="tel:+9779714040196" className="hover:text-navy-600">
+                        +977 971-4040196
                       </Link>
                     </p>
                   </div>

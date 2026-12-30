@@ -43,7 +43,7 @@ export default function CountryCard({
         )}
         <div className="relative h-48">
           <Image src={image || "/placeholder.svg"} alt={name} fill className="object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end">
+          <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-950/40 to-transparent flex items-end">
             <div className="p-6 w-full">
               <div className="flex items-center justify-between">
                 <h3 className="text-white font-bold text-2xl">{name}</h3>
@@ -71,7 +71,7 @@ export default function CountryCard({
             <ul className="space-y-1.5 pl-4">
               {universities.slice(0, 3).map((uni, i) => (
                 <li key={i} className="flex items-start">
-                  <Check className="mr-2 h-4 w-4 text-green-500 shrink-0 mt-0.5" />
+                  <Check className="mr-2 h-4 w-4 text-gold-600 shrink-0 mt-0.5" />
                   <span className="text-sm text-gray-600">{uni}</span>
                 </li>
               ))}
@@ -87,7 +87,7 @@ export default function CountryCard({
               <ul className="space-y-1.5 pl-4">
                 {appliedCourses.slice(0, 3).map((course, i) => (
                   <li key={i} className="flex items-start">
-                    <Check className="mr-2 h-4 w-4 text-green-500 shrink-0 mt-0.5" />
+                    <Check className="mr-2 h-4 w-4 text-gold-600 shrink-0 mt-0.5" />
                     <span className="text-sm text-gray-600">{course}</span>
                   </li>
                 ))}

@@ -10,13 +10,7 @@ export default function DestinationsPage() {
       {/* Hero Section */}
       <section className="relative h-[300px] flex items-center">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/placeholder.svg?height=300&width=1920"
-            alt="Study Destinations"
-            fill
-            className="object-cover brightness-[0.7]"
-            priority
-          />
+          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
         </div>
         <div className="container relative z-10 text-white">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Study Destinations</h1>
@@ -28,7 +22,7 @@ export default function DestinationsPage() {
       </section>
 
       {/* Destinations Overview */}
-      <section className="py-16 bg-black text-white">
+      <section className="py-16 bg-navy-950 text-white">
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-white">Your Global Education Options</h2>
@@ -40,10 +34,10 @@ export default function DestinationsPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
             {/* UK */}
-            <div id="uk" className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div id="uk" className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/uk-destination.jpeg" alt="United Kingdom" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -98,10 +92,10 @@ export default function DestinationsPage() {
             </div>
 
             {/* USA */}
-            <div id="usa" className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div id="usa" className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/usa-destination.png" alt="United States" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -156,10 +150,10 @@ export default function DestinationsPage() {
             </div>
 
             {/* Canada */}
-            <div id="canada" className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div id="canada" className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/canada-destination.jpeg" alt="Canada" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -216,10 +210,10 @@ export default function DestinationsPage() {
             </div>
 
             {/* Germany */}
-            <div id="germany" className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div id="germany" className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/germany-destination.png" alt="Germany" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -276,10 +270,10 @@ export default function DestinationsPage() {
             </div>
 
             {/* Australia */}
-            <div id="australia" className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div id="australia" className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/australia-destination.png" alt="Australia" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -339,7 +333,7 @@ export default function DestinationsPage() {
       </section>
 
       {/* Comparison Section */}
-      <section className="py-16 bg-gray-900 text-white">
+      <section className="py-16 bg-navy-900 text-white">
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-white">Destination Comparison</h2>
@@ -351,7 +345,7 @@ export default function DestinationsPage() {
           <div className="overflow-x-auto">
             <table className="w-full border-collapse">
               <thead>
-                <tr className="bg-black text-white">
+                <tr className="bg-navy-950 text-white">
                   <th className="p-4 text-left border-b border-gray-700">Factor</th>
                   <th className="p-4 text-center border-b border-gray-700">
                     <div className="flex flex-col items-center">
@@ -398,7 +392,7 @@ export default function DestinationsPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b border-gray-800 bg-gray-900">
+                <tr className="border-b border-navy-700 bg-navy-900">
                   <td className="p-4 font-medium">Average Tuition (Annual)</td>
                   <td className="p-4 text-center">£15,000 - £25,000</td>
                   <td className="p-4 text-center">$20,000 - $50,000</td>
@@ -406,7 +400,7 @@ export default function DestinationsPage() {
                   <td className="p-4 text-center">€0 - €3,000</td>
                   <td className="p-4 text-center">AUD 25,000 - 50,000</td>
                 </tr>
-                <tr className="border-b border-gray-800 bg-gray-800">
+                <tr className="border-b border-navy-700 bg-navy-800">
                   <td className="p-4 font-medium">Work During Studies</td>
                   <td className="p-4 text-center">20 hrs/week</td>
                   <td className="p-4 text-center">20 hrs/week (on-campus)</td>
@@ -414,7 +408,7 @@ export default function DestinationsPage() {
                   <td className="p-4 text-center">140 full days/year</td>
                   <td className="p-4 text-center">48 hrs/fortnight</td>
                 </tr>
-                <tr className="border-b border-gray-800 bg-gray-900">
+                <tr className="border-b border-navy-700 bg-navy-900">
                   <td className="p-4 font-medium">Post-Study Work Rights</td>
                   <td className="p-4 text-center">18 months from Jan 2027 (3 yrs PhD)</td>
                   <td className="p-4 text-center">1 year (3 for STEM)</td>
@@ -422,7 +416,7 @@ export default function DestinationsPage() {
                   <td className="p-4 text-center">18 months</td>
                   <td className="p-4 text-center">2-3 years</td>
                 </tr>
-                <tr className="border-b border-gray-800 bg-gray-800">
+                <tr className="border-b border-navy-700 bg-navy-800">
                   <td className="p-4 font-medium">Path to Residency</td>
                   <td className="p-4 text-center">Moderate</td>
                   <td className="p-4 text-center">Challenging</td>
@@ -430,7 +424,7 @@ export default function DestinationsPage() {
                   <td className="p-4 text-center">Good</td>
                   <td className="p-4 text-center">Good</td>
                 </tr>
-                <tr className="border-b border-gray-800 bg-gray-900">
+                <tr className="border-b border-navy-700 bg-navy-900">
                   <td className="p-4 font-medium">Average Living Costs (Monthly)</td>
                   <td className="p-4 text-center">£1,203 - £1,570</td>
                   <td className="p-4 text-center">$1,500 - $2,500</td>
@@ -445,7 +439,7 @@ export default function DestinationsPage() {
       </section>
 
       {/* Decision Factors */}
-      <section className="py-16 bg-black text-white">
+      <section className="py-16 bg-navy-950 text-white">
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-white">Choosing Your Ideal Destination</h2>
@@ -493,7 +487,7 @@ export default function DestinationsPage() {
                 icon: <Users className="h-10 w-10 text-red-400" />,
               },
             ].map((factor, i) => (
-              <Card key={i} className="border-none bg-gray-900 shadow-md hover:shadow-lg transition-shadow">
+              <Card key={i} className="border-none bg-navy-900 shadow-md hover:shadow-lg transition-shadow">
                 <CardContent className="pt-6">
                   <div className="mb-4">{factor.icon}</div>
                   <h3 className="text-xl font-bold mb-2 text-white">{factor.title}</h3>
@@ -506,7 +500,7 @@ export default function DestinationsPage() {
       </section>
 
       {/* Visa Services Section */}
-      <section className="py-16 bg-gray-900 text-white">
+      <section className="py-16 bg-navy-900 text-white">
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-white">Our Visa Support Services</h2>
@@ -554,7 +548,7 @@ export default function DestinationsPage() {
                 icon: <Plane className="h-10 w-10 text-red-400" />,
               },
             ].map((service, i) => (
-              <Card key={i} className="border-none bg-black shadow-md hover:shadow-lg transition-shadow">
+              <Card key={i} className="border-none bg-navy-950 shadow-md hover:shadow-lg transition-shadow">
                 <CardContent className="pt-6">
                   <div className="mb-2">{service.icon}</div>
                   <h3 className="text-xl font-bold mb-2 text-white">{service.title}</h3>

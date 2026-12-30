@@ -2,7 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Check, BookOpen, Briefcase, GraduationCap, TrendingUp } from "lucide-react"
+import { Check, BookOpen, Briefcase, GraduationCap, TrendingUp, Cpu, Cog, HeartPulse, Palette, Leaf } from "lucide-react"
 import AppliedCoursesScrollHandler from "./scroll-handler"
 
 export default function AppliedCoursesPage() {
@@ -12,13 +12,7 @@ export default function AppliedCoursesPage() {
       {/* Hero Section */}
       <section className="relative h-[300px] flex items-center">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/placeholder.svg?height=300&width=1920"
-            alt="Applied Courses"
-            fill
-            className="object-cover brightness-[0.7]"
-            priority
-          />
+          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
         </div>
         <div className="container relative z-10 text-white">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Applied & Industry-Relevant Courses</h1>
@@ -35,7 +29,7 @@ export default function AppliedCoursesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <Image
-                src="/placeholder.svg?height=500&width=600"
+                src="/images/australia-destination.png"
                 alt="Applied Education"
                 width={600}
                 height={500}
@@ -66,7 +60,7 @@ export default function AppliedCoursesPage() {
                     "Better return on investment for your education expenses",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start">
-                      <Check className="mr-2 h-5 w-5 text-green-500 shrink-0 mt-0.5" />
+                      <Check className="mr-2 h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -105,7 +99,7 @@ export default function AppliedCoursesPage() {
                   "Cloud Computing",
                   "Mobile App Development",
                 ],
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <Cpu className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Engineering & Manufacturing",
@@ -119,7 +113,7 @@ export default function AppliedCoursesPage() {
                   "Automotive Engineering",
                   "Robotics & Automation",
                 ],
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <Cog className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Business & Management",
@@ -133,7 +127,7 @@ export default function AppliedCoursesPage() {
                   "Business Analytics",
                   "International Business",
                 ],
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <Briefcase className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Healthcare & Medical Sciences",
@@ -147,7 +141,7 @@ export default function AppliedCoursesPage() {
                   "Public Health",
                   "Health Informatics",
                 ],
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <HeartPulse className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Creative & Digital Media",
@@ -161,7 +155,7 @@ export default function AppliedCoursesPage() {
                   "Digital Marketing",
                   "Web Development",
                 ],
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <Palette className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Environmental & Sustainability",
@@ -175,7 +169,7 @@ export default function AppliedCoursesPage() {
                   "Urban Planning",
                   "Conservation Technology",
                 ],
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <Leaf className="h-10 w-10 text-gold-500" />,
               },
             ].map((field, i) => (
               <Card key={i} className="border-none shadow-md hover:shadow-lg transition-shadow">
@@ -189,7 +183,7 @@ export default function AppliedCoursesPage() {
                   <ul className="space-y-1">
                     {field.courses.map((course, j) => (
                       <li key={j} className="flex items-start">
-                        <Check className="mr-2 h-4 w-4 text-green-500 shrink-0 mt-0.5" />
+                        <Check className="mr-2 h-4 w-4 text-gold-600 shrink-0 mt-0.5" />
                         <span className="text-sm">{course}</span>
                       </li>
                     ))}
@@ -217,25 +211,25 @@ export default function AppliedCoursesPage() {
                 title: "Assess Your Profile",
                 description:
                   "We evaluate your academic background, skills, and interests to identify suitable fields of study.",
-                icon: <GraduationCap className="h-10 w-10 text-navy-600" />,
+                icon: <GraduationCap className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Research Job Markets",
                 description:
                   "We analyze global job markets to identify fields with strong demand and growth potential.",
-                icon: <TrendingUp className="h-10 w-10 text-navy-600" />,
+                icon: <TrendingUp className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Match With Programs",
                 description:
                   "We find programs that combine academic quality with practical skills and industry connections.",
-                icon: <BookOpen className="h-10 w-10 text-navy-600" />,
+                icon: <BookOpen className="h-10 w-10 text-gold-500" />,
               },
               {
                 title: "Career Pathway Planning",
                 description:
                   "We help you understand the career pathways available after completing your chosen program.",
-                icon: <Briefcase className="h-10 w-10 text-navy-600" />,
+                icon: <Briefcase className="h-10 w-10 text-gold-500" />,
               },
             ].map((step, i) => (
               <Card key={i} className="border-none shadow-md hover:shadow-lg transition-shadow">

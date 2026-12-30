@@ -265,3 +265,19 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---- Premium navy & gold theme ---- */
+h1, h2, h3 { font-family: var(--font-display), Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+h1 { line-height: 1.05; }
+svg.lucide { stroke-width: 1.4; }
+.hero-pattern {
+  background-color: #0a1020;
+  background-image:
+    radial-gradient(ellipse 60% 70% at 85% 20%, rgba(201, 164, 76, 0.22), transparent 60%),
+    radial-gradient(ellipse 50% 60% at 10% 90%, rgba(44, 60, 97, 0.9), transparent 70%),
+    linear-gradient(rgba(201, 164, 76, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 164, 76, 0.07) 1px, transparent 1px);
+  background-size: auto, auto, 64px 64px, 64px 64px;
+}
+.gold-rule { display: block; width: 56px; height: 2px; background: #b8913a; }
+.eyebrow { font-size: 0.75rem; letter-spacing: 0.22em; text-transform: uppercase; color: #b8913a; font-weight: 700; }

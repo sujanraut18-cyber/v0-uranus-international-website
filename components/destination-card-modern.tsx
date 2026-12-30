@@ -117,10 +117,10 @@ export default function DestinationCardModern({
   ]
 
   return (
-    <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+    <div className="bg-white rounded-sm shadow-lg overflow-hidden">
       <div className="relative h-48 md:h-56">
         <Image src={image || "/placeholder.svg"} alt={name} fill className="object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+        <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 to-transparent flex items-end">
           <div className="p-6 w-full flex justify-between items-end">
             <div>
               <h3 className="text-2xl font-bold text-white">{name}</h3>
@@ -137,7 +137,7 @@ export default function DestinationCardModern({
 
         <div className="space-y-3">
           {tabs.map((tab) => (
-            <div key={tab.id} className="border border-gray-200 rounded-lg overflow-hidden">
+            <div key={tab.id} className="border border-gray-200 rounded-sm overflow-hidden">
               <button
                 onClick={() => toggleTab(tab.id)}
                 className={`w-full p-4 flex items-center justify-between text-left transition-colors ${

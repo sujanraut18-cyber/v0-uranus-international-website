@@ -9,13 +9,7 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative h-[300px] flex items-center">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/placeholder.svg?height=300&width=1920"
-            alt="About Uranus International Education"
-            fill
-            className="object-cover brightness-[0.7]"
-            priority
-          />
+          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
         </div>
         <div className="container relative z-10 text-white">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">About Us</h1>
@@ -72,7 +66,7 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-8 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="bg-red-50 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
                 <Sparkles className="h-8 w-8 text-red-600" />
               </div>
@@ -84,7 +78,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-8 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="bg-red-50 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
                 <Globe className="h-8 w-8 text-red-600" />
               </div>
@@ -96,7 +90,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-8 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="bg-red-50 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
                 <BookOpen className="h-8 w-8 text-red-600" />
               </div>
@@ -115,7 +109,7 @@ export default function AboutPage() {
       <section className="py-16 bg-white">
         <div className="container">
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-navy-50 p-8 rounded-lg">
+            <div className="bg-navy-50 p-8 rounded-sm">
               <Target className="h-12 w-12 text-navy-600 mb-4" />
               <h3 className="text-xl font-bold mb-4">Our Mission</h3>
               <p className="text-gray-700">
@@ -125,7 +119,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-navy-50 p-8 rounded-lg">
+            <div className="bg-navy-50 p-8 rounded-sm">
               <Users className="h-12 w-12 text-navy-600 mb-4" />
               <h3 className="text-xl font-bold mb-4">Our Vision</h3>
               <p className="text-gray-700">
@@ -149,7 +143,7 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-6 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="mb-4 bg-red-50 p-3 rounded-full w-12 h-12 flex items-center justify-center">
                 <Award className="h-6 w-6 text-red-600" />
               </div>
@@ -160,7 +154,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-6 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="mb-4 bg-red-50 p-3 rounded-full w-12 h-12 flex items-center justify-center">
                 <Award className="h-6 w-6 text-red-600" />
               </div>
@@ -171,7 +165,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-6 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="mb-4 bg-red-50 p-3 rounded-full w-12 h-12 flex items-center justify-center">
                 <Users className="h-6 w-6 text-red-600" />
               </div>
@@ -183,7 +177,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+            <div className="bg-white p-6 rounded-sm shadow-md hover:shadow-lg transition-shadow">
               <div className="mb-4 bg-red-50 p-3 rounded-full w-12 h-12 flex items-center justify-center">
                 <Clock className="h-6 w-6 text-red-600" />
               </div>
@@ -197,51 +191,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Our Team Section */}
-      <section className="py-16 bg-white">
-        <div className="container">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold tracking-tight text-navy-600">Meet Our Expert Team</h2>
-            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Our team of experienced counselors is dedicated to helping you achieve your study abroad goals.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                name: "Sunita Thapa",
-                position: "Senior Education Counselor",
-                bio: "Specializing in UK and Canada admissions, Sunita helps students find and apply to universities that suit their goals.",
-                image: "/placeholder.svg?height=300&width=300",
-              },
-              {
-                name: "Anil Poudel",
-                position: "Visa Specialist",
-                bio: "An expert in visa regulations and immigration policies, Anil helps students prepare complete and accurate visa applications.",
-                image: "/placeholder.svg?height=300&width=300",
-              },
-              {
-                name: "Priya Sharma",
-                position: "Student Success Coordinator",
-                bio: "Priya focuses on pre-departure preparation and helps students transition smoothly to life abroad.",
-                image: "/placeholder.svg?height=300&width=300",
-              },
-            ].map((member, i) => (
-              <div key={i} className="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
-                <div className="relative h-64">
-                  <Image src={member.image || "/placeholder.svg"} alt={member.name} fill className="object-cover" />
-                </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-bold">{member.name}</h3>
-                  <p className="text-navy-600 mb-2">{member.position}</p>
-                  <p className="text-gray-600">{member.bio}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Why Choose Us Section */}
       <section className="py-16 bg-gray-50">
@@ -270,7 +219,7 @@ export default function AboutPage() {
                   "Continuous support even after you reach your destination",
                 ].map((item, i) => (
                   <li key={i} className="flex items-start">
-                    <Check className="mr-3 h-6 w-6 text-green-500 shrink-0 mt-0.5" />
+                    <Check className="mr-3 h-6 w-6 text-gold-600 shrink-0 mt-0.5" />
                     <span className="text-gray-600">{item}</span>
                   </li>
                 ))}
@@ -278,7 +227,7 @@ export default function AboutPage() {
             </div>
             <div>
               <Image
-                src="/placeholder.svg?height=500&width=600"
+                src="/images/graduate-freedom.png"
                 alt="Uranus International Education Office"
                 width={600}
                 height={500}

@@ -163,7 +163,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
   const whatsapp = `https://wa.me/9779714040196?text=${encodeURIComponent(`Hello, I want to study in ${c.name}. Please guide me.`)}`
 
   const Block = ({ icon: Icon, title, items }: { icon: any; title: string; items: string[] }) => (
-    <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6">
+    <div className="bg-white rounded-sm shadow-md border border-gray-100 p-6">
       <div className="flex items-center gap-3 mb-4">
         <Icon className={`h-6 w-6 ${c.accent}`} />
         <h2 className="text-xl font-bold">{title}</h2>
@@ -171,7 +171,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
       <ul className="space-y-2 text-gray-700">
         {items.map((item) => (
           <li key={item} className="flex items-start gap-2">
-            <CheckCircle2 className="h-5 w-5 text-green-600 shrink-0 mt-0.5" />
+            <CheckCircle2 className="h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
             <span>{item}</span>
           </li>
         ))}
@@ -217,7 +217,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
         </div>
       </section>
 
-      <section className="py-12 bg-black text-white">
+      <section className="py-12 bg-navy-950 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold">Ready to study in {c.name}?</h2>
           <p className="mt-3 text-gray-300 max-w-xl mx-auto">

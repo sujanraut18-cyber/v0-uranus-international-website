@@ -20,22 +20,16 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center pt-16">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/placeholder.svg?height=1080&width=1920"
-            alt="International education and global opportunities"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 via-navy-800/80 to-navy-700/70"></div>
+          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
+          
         </div>
 
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-4xl space-y-8">
             {/* Trust Badge */}
-            <div className="inline-flex items-center rounded-full border px-4 py-2 text-sm font-semibold border-gold-400 text-white bg-navy-800/80 backdrop-blur-sm">
+            <div className="inline-flex items-center rounded-sm border px-4 py-2 text-sm font-semibold border-gold-400/60 text-white bg-navy-800/80 backdrop-blur-sm">
               <Award className="h-4 w-4 mr-2 text-gold-400" />
-              <span className="flex h-2 w-2 rounded-full bg-green-400 mr-2 animate-pulse"></span>
+              
               Guiding Nepali students toward quality education in the UK and Germany.
             </div>
 
@@ -44,9 +38,10 @@ export default function Home() {
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
                 Your Dream,
                 <br />
-                <span className="text-red-400">Our Direction</span>
+                <span className="italic text-gold-300">Our Direction</span>
               </h1>
-              <p className="text-xl md:text-2xl text-red-300 font-semibold">Expert Guidance for Global Education</p>
+              <span className="gold-rule" />
+              <p className="eyebrow">Expert guidance for global education</p>
             </div>
 
             {/* Value Proposition */}
@@ -58,22 +53,22 @@ export default function Home() {
 
             {/* Key Benefits */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
-              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-lg p-4">
-                <Users className="h-6 w-6 text-green-400" />
+              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-sm p-4">
+                <Users className="h-6 w-6 text-gold-300" />
                 <div>
                   <div className="text-white font-semibold">Personal Guidance</div>
                   <div className="text-gray-300 text-sm">One-to-one counselling</div>
                 </div>
               </div>
-              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-lg p-4">
-                <Award className="h-6 w-6 text-blue-400" />
+              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-sm p-4">
+                <Award className="h-6 w-6 text-gold-300" />
                 <div>
                   <div className="text-white font-semibold">Visa Support</div>
                   <div className="text-gray-300 text-sm">Documents & interview prep</div>
                 </div>
               </div>
-              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-lg p-4">
-                <Globe className="h-6 w-6 text-yellow-400" />
+              <div className="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-sm p-4">
+                <Globe className="h-6 w-6 text-gold-300" />
                 <div>
                   <div className="text-white font-semibold">5 Countries</div>
                   <div className="text-gray-300 text-sm">Study Destinations</div>
@@ -113,8 +108,8 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="fade-in-up">
               <div className="relative">
-                <div className="absolute -top-6 -left-6 w-24 h-24 bg-navy-50 rounded-lg z-0"></div>
-                <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-gold-50 rounded-lg z-0"></div>
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-navy-50 rounded-sm z-0"></div>
+                <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-gold-50 rounded-sm z-0"></div>
                 <div className="relative z-10">
                   <Image
                     src="/images/graduate-freedom.png"
@@ -124,7 +119,7 @@ export default function Home() {
                     className="rounded-lg shadow-xl object-cover"
                   />
                 </div>
-                <div className="absolute -bottom-10 -left-10 bg-white p-4 rounded-lg shadow-lg z-20">
+                <div className="absolute -bottom-10 -left-10 bg-white p-4 rounded-sm shadow-lg z-20">
                   <div className="flex items-center gap-3">
                     <div className="bg-navy-50 p-2 rounded-full">
                       <GraduationCap className="h-8 w-8 text-navy-600" />
@@ -197,7 +192,7 @@ export default function Home() {
       <AustraliaFeature />
 
       {/* Study Destinations Preview */}
-      <section id="study-destinations" className="py-24 bg-black text-white">
+      <section id="study-destinations" className="py-24 bg-navy-950 text-white">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-16 fade-in-up">
             <div className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold border-gray-700 text-gray-300 mb-4">
@@ -216,10 +211,10 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 fade-in-up">
             {/* UK Card */}
-            <div className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/uk-destination.jpeg" alt="United Kingdom" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -256,10 +251,10 @@ export default function Home() {
             </div>
 
             {/* USA Card */}
-            <div className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/usa-destination.png" alt="United States" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -296,10 +291,10 @@ export default function Home() {
             </div>
 
             {/* Canada Card */}
-            <div className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/canada-destination.jpeg" alt="Canada" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -338,10 +333,10 @@ export default function Home() {
             </div>
 
             {/* Germany Card */}
-            <div className="bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800">
+            <div className="bg-navy-900 rounded-sm overflow-hidden shadow-lg border border-navy-700">
               <div className="relative h-64">
                 <Image src="/images/germany-destination.png" alt="Germany" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 to-transparent"></div>
                 <div className="absolute bottom-0 left-0 p-6 flex items-center gap-4">
                   <div className="h-16 w-24 relative">
                     <Image
@@ -359,7 +354,7 @@ export default function Home() {
               </div>
               <div className="p-6">
                 <div className="mb-6">
-                  <h4 className="text-xl font-semibold mb-2 text-yellow-400">Key Highlights</h4>
+                  <h4 className="text-xl font-semibold mb-2 text-gold-300">Key Highlights</h4>
                   <ul className="space-y-2 text-gray-300">
                     <li className="flex items-start">
                       <span className="mr-2">•</span>

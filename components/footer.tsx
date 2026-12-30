@@ -94,6 +94,7 @@ export default function Footer() {
                 { name: "Study Destinations", href: "/destinations" },
                 { name: "Applied Courses", href: "/applied-courses" },
                 { name: "Services", href: "/services" },
+                { name: "Useful Links", href: "/resources" },
                 { name: "Contact Us", href: "/contact" },
               ].map((link) => (
                 <li key={link.name}>

@@ -32,9 +32,9 @@ export default function GermanyFeature() {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="absolute -top-6 -left-6 w-24 h-24 bg-yellow-50 rounded-lg z-0"></div>
-            <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-red-50 rounded-lg z-0"></div>
-            <div className="relative z-10 rounded-lg overflow-hidden shadow-2xl">
+            <div className="absolute -top-6 -left-6 w-24 h-24 bg-yellow-50 rounded-sm z-0"></div>
+            <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-red-50 rounded-sm z-0"></div>
+            <div className="relative z-10 rounded-sm overflow-hidden shadow-2xl">
               <Image
                 src="/images/germany-destination.png"
                 alt="Germany"
@@ -43,7 +43,7 @@ export default function GermanyFeature() {
                 className="w-full h-auto object-cover"
               />
             </div>
-            <div className="absolute -bottom-10 -right-10 bg-white p-4 rounded-lg shadow-lg z-20">
+            <div className="absolute -bottom-10 -right-10 bg-white p-4 rounded-sm shadow-lg z-20">
               <div className="flex items-center gap-3">
                 <div className="bg-yellow-50 p-2 rounded-full">
                   <Image
@@ -79,8 +79,8 @@ export default function GermanyFeature() {
                 <Card>
                   <CardContent className="pt-6">
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="bg-yellow-100 p-2 rounded-full shrink-0">
-                        <GraduationCap className="h-5 w-5 text-yellow-600" />
+                      <div className="bg-navy-50 ring-1 ring-gold-300 p-2 rounded-sm shrink-0">
+                        <GraduationCap className="h-5 w-5 text-gold-600" />
                       </div>
                       <div>
                         <h3 className="font-bold text-lg mb-1">World-Class Education System</h3>
@@ -93,8 +93,8 @@ export default function GermanyFeature() {
                     </div>
 
                     <div className="flex items-start gap-4">
-                      <div className="bg-yellow-100 p-2 rounded-full shrink-0">
-                        <Euro className="h-5 w-5 text-yellow-600" />
+                      <div className="bg-navy-50 ring-1 ring-gold-300 p-2 rounded-sm shrink-0">
+                        <Euro className="h-5 w-5 text-gold-600" />
                       </div>
                       <div>
                         <h3 className="font-bold text-lg mb-1">Tuition-Free Education</h3>
@@ -113,7 +113,7 @@ export default function GermanyFeature() {
                 <Card>
                   <CardContent className="pt-6">
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="bg-red-100 p-2 rounded-full shrink-0">
+                      <div className="bg-navy-50 ring-1 ring-gold-300 p-2 rounded-sm shrink-0">
                         <Home className="h-5 w-5 text-red-600" />
                       </div>
                       <div>
@@ -130,7 +130,7 @@ export default function GermanyFeature() {
                     </div>
 
                     <div className="flex items-start gap-4">
-                      <div className="bg-red-100 p-2 rounded-full shrink-0">
+                      <div className="bg-navy-50 ring-1 ring-gold-300 p-2 rounded-sm shrink-0">
                         <Clock className="h-5 w-5 text-red-600" />
                       </div>
                       <div>
@@ -149,7 +149,7 @@ export default function GermanyFeature() {
                 <Card>
                   <CardContent className="pt-6">
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="bg-blue-100 p-2 rounded-full shrink-0">
+                      <div className="bg-navy-50 ring-1 ring-gold-300 p-2 rounded-sm shrink-0">
                         <Plane className="h-5 w-5 text-blue-600" />
                       </div>
                       <div>
@@ -163,7 +163,7 @@ export default function GermanyFeature() {
                     </div>
 
                     <div className="flex items-start gap-4">
-                      <div className="bg-blue-100 p-2 rounded-full shrink-0">
+                      <div className="bg-navy-50 ring-1 ring-gold-300 p-2 rounded-sm shrink-0">
                         <Briefcase className="h-5 w-5 text-blue-600" />
                       </div>
                       <div>

@@ -65,13 +65,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="relative h-[300px] flex items-center">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/placeholder.svg?height=300&width=1920"
-            alt="Contact Us"
-            fill
-            className="object-cover brightness-[0.7]"
-            priority
-          />
+          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
         </div>
         <div className="container relative z-10 text-white">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Contact Us</h1>
@@ -131,7 +125,7 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="bg-gray-100 p-6 rounded-lg">
+              <div className="bg-gray-100 p-6 rounded-sm">
                 <h3 className="font-semibold mb-2">Connect With Us</h3>
                 <p className="text-gray-600 mb-4">
                   Follow us on social media for the latest updates on study abroad opportunities, visa changes, and
@@ -226,8 +220,8 @@ export default function ContactPage() {
               <h2 className="text-2xl font-bold tracking-tight text-navy-600 mb-6">Send Us a Message</h2>
 
               {isSuccess ? (
-                <div className="bg-green-50 border border-green-200 rounded-lg p-6 text-center">
-                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mb-4">
+                <div className="bg-green-50 border border-green-200 rounded-sm p-6 text-center">
+                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-navy-50 mb-4">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       width="24"
@@ -238,7 +232,7 @@ export default function ContactPage() {
                       strokeWidth="2"
                       strokeLinecap="round"
                       strokeLinejoin="round"
-                      className="text-green-600"
+                      className="text-gold-600"
                     >
                       <polyline points="20 6 9 17 4 12"></polyline>
                     </svg>
@@ -465,7 +459,7 @@ export default function ContactPage() {
                   "Simply book a free consultation through our website, by phone, or by visiting our office. Our counselors will guide you through the entire process from there.",
               },
             ].map((faq, i) => (
-              <div key={i} className="bg-gray-50 p-6 rounded-lg">
+              <div key={i} className="bg-gray-50 p-6 rounded-sm">
                 <h3 className="font-semibold text-navy-600 mb-2">{faq.question}</h3>
                 <p className="text-gray-600">{faq.answer}</p>
               </div>

@@ -10,13 +10,7 @@ export default function ServicesPage() {
       {/* Hero Section */}
       <section className="relative h-[300px] flex items-center">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/placeholder.svg?height=300&width=1920"
-            alt="Our Services"
-            fill
-            className="object-cover brightness-[0.7]"
-            priority
-          />
+          <div className="absolute inset-0 hero-pattern" aria-hidden="true" />
         </div>
         <div className="container relative z-10 text-white">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Our Services</h1>
@@ -96,7 +90,7 @@ export default function ServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <Image
-                src="/placeholder.svg?height=500&width=600"
+                src="/images/uk-destination.jpeg"
                 alt="Education Counseling"
                 width={600}
                 height={500}
@@ -128,7 +122,7 @@ export default function ServicesPage() {
                     "In-depth information about applied and industry-relevant courses with strong job prospects",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start">
-                      <Check className="mr-2 h-5 w-5 text-green-500 shrink-0 mt-0.5" />
+                      <Check className="mr-2 h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -172,7 +166,7 @@ export default function ServicesPage() {
                     "Strategic course selection advice focusing on applied programs with strong industry connections",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start">
-                      <Check className="mr-2 h-5 w-5 text-green-500 shrink-0 mt-0.5" />
+                      <Check className="mr-2 h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -185,7 +179,7 @@ export default function ServicesPage() {
             </div>
             <div className="order-1 md:order-2">
               <Image
-                src="/placeholder.svg?height=500&width=600"
+                src="/images/canada-destination.jpeg"
                 alt="Application Assistance"
                 width={600}
                 height={500}
@@ -202,7 +196,7 @@ export default function ServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <Image
-                src="/placeholder.svg?height=500&width=600"
+                src="/images/germany-destination.png"
                 alt="Visa Guidance"
                 width={600}
                 height={500}
@@ -233,7 +227,7 @@ export default function ServicesPage() {
                     "Regular updates on visa application status",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start">
-                      <Check className="mr-2 h-5 w-5 text-green-500 shrink-0 mt-0.5" />
+                      <Check className="mr-2 h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -276,7 +270,7 @@ export default function ServicesPage() {
                     "Guidance on part-time work regulations and opportunities",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start">
-                      <Check className="mr-2 h-5 w-5 text-green-500 shrink-0 mt-0.5" />
+                      <Check className="mr-2 h-5 w-5 text-gold-600 shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -289,7 +283,7 @@ export default function ServicesPage() {
             </div>
             <div className="order-1 md:order-2">
               <Image
-                src="/placeholder.svg?height=500&width=600"
+                src="/images/usa-destination.png"
                 alt="Pre-Departure Support"
                 width={600}
                 height={500}

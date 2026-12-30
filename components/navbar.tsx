@@ -15,6 +15,7 @@ const navItems = [
   { label: "Services", href: "/#services" },
   { label: "Destinations", href: "/destinations" },
   { label: "Applied Courses", href: "/applied-courses" },
+  { label: "Useful Links", href: "/resources" },
   { label: "Contact Us", href: "/contact" },
 ]
 
@@ -35,7 +36,7 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true })
 
     // Load every menu page in the background so clicks open instantly
-    ;["/", "/destinations", "/applied-courses", "/contact", "/services", "/about"].forEach((route) => {
+    ;["/", "/destinations", "/applied-courses", "/contact", "/resources", "/services", "/about"].forEach((route) => {
       try {
         router.prefetch(route)
       } catch {}

@@ -136,7 +136,7 @@ export default function TestimonialCarousel() {
             }}
             className="absolute w-full h-full"
           >
-            <Card className="bg-white shadow-xl rounded-xl overflow-hidden h-full">
+            <Card className="bg-white shadow-xl rounded-sm overflow-hidden h-full">
               <div className="grid md:grid-cols-5 h-full">
                 <div className="md:col-span-2 bg-navy-800 p-6 flex flex-col justify-center items-center text-center">
                   <div className="relative h-24 w-24 rounded-full overflow-hidden border-4 border-white mb-4">

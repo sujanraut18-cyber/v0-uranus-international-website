@@ -17,7 +17,7 @@ export default function ServiceCard({ title, description, icon }: ServiceCardPro
       <Card className="border-none shadow-xl h-full service-card overflow-hidden">
         <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-gold-400 to-gold-600"></div>
         <CardHeader className="pt-8">
-          <div className="bg-navy-50 p-3 rounded-lg inline-block mb-4">{icon}</div>
+          <div className="bg-navy-50 p-3 rounded-sm inline-block mb-4">{icon}</div>
           <h3 className="font-bold text-xl text-navy-800">{title}</h3>
         </CardHeader>
         <CardContent>

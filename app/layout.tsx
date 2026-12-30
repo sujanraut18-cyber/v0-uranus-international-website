@@ -1,14 +1,15 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Suspense } from "react"
-import { Inter } from "next/font/google"
+import { Cormorant_Garamond, Manrope } from "next/font/google"
 import "./globals.css"
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 import { ThemeProvider } from "@/components/theme-provider"
 import ScrollHandler from "@/components/scroll-handler"
 
-const inter = Inter({ subsets: ["latin"] })
+const display = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display", display: "swap" })
+const sans = Manrope({ subsets: ["latin"], variable: "--font-sans", display: "swap" })
 
 export const metadata: Metadata = {
   title: "Uranus International Education | Premier Study Abroad Consultancy in Nepal",
@@ -16,8 +17,7 @@ export const metadata: Metadata = {
     "Educational consultancy in Nepal helping students apply to top universities in UK, USA, Canada, Germany, and Australia with focus on applied and industry-relevant courses.",
   keywords:
     "study abroad, education consultancy, Nepal, UK, USA, Canada, Germany, Australia, visa support, university application",
-    generator: 'v0.app'
-}
+    }
 
 export default function RootLayout({
   children,
@@ -26,7 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body className={`${display.variable} ${sans.variable} font-sans antialiased text-navy-900 bg-[#fbfaf7]`}>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           <div className="flex min-h-screen flex-col relative">
             <Suspense fallback={null}>

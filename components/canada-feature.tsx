@@ -32,8 +32,8 @@ export default function CanadaFeature() {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="absolute -top-6 -left-6 w-24 h-24 bg-red-50 rounded-sm z-0"></div>
-            <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-red-50 rounded-sm z-0"></div>
+            <div className="hidden md:block absolute -top-6 -left-6 w-24 h-24 bg-red-50 rounded-sm z-0"></div>
+            <div className="hidden md:block absolute -bottom-6 -right-6 w-24 h-24 bg-red-50 rounded-sm z-0"></div>
             <div className="relative z-10 rounded-sm overflow-hidden shadow-2xl">
               <Image
                 src="/images/canada-destination.jpeg"
@@ -43,7 +43,7 @@ export default function CanadaFeature() {
                 className="w-full h-auto object-cover"
               />
             </div>
-            <div className="absolute -bottom-10 -right-10 bg-white p-4 rounded-sm shadow-lg z-20">
+            <div className="absolute -bottom-8 right-2 md:-bottom-10 md:-right-10 bg-white p-3 md:p-4 rounded-sm shadow-lg z-20">
               <div className="flex items-center gap-3">
                 <div className="bg-red-50 p-2 rounded-full">
                   <Image
@@ -69,7 +69,7 @@ export default function CanadaFeature() {
             viewport={{ once: true }}
           >
             <Tabs defaultValue="education" className="w-full">
-              <TabsList className="grid grid-cols-4 mb-8">
+              <TabsList className="grid grid-cols-2 md:grid-cols-4 gap-1 h-auto p-1 mb-8">
                 <TabsTrigger value="education">Education</TabsTrigger>
                 <TabsTrigger value="practical">Practical Info</TabsTrigger>
                 <TabsTrigger value="opportunities">Opportunities</TabsTrigger>

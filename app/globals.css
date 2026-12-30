@@ -153,6 +153,7 @@
   right: 30px;
   z-index: 100;
   animation: pulse 2s infinite;
+  border-radius: 9999px;
 }
 
 @keyframes pulse {
